@@ -1,34 +1,37 @@
 {
-  "generated_at": "2026-11-09T19:18:51+00:00",
-  "duration_min": 81.1,
-  "programs": 107,
-  "companies_with_programs": 70,
+  "generated_at": "2026-11-16T19:05:57+00:00",
+  "duration_min": 86.0,
+  "programs": 109,
+  "companies_with_programs": 73,
   "by_source": {
-    "crawl": 47,
-    "curated": 52,
+    "crawl": 48,
+    "curated": 53,
     "workday": 5,
     "manual": 2,
     "ashby": 1
   },
   "by_status": {
-    "Unknown": 64,
-    "Open": 38,
+    "Unknown": 68,
+    "Open": 36,
     "Rolling": 1,
     "Closed": 4
   },
   "by_field": {
-    "Software Engineering": 55,
-    "General Tech": 37,
+    "Software Engineering": 53,
+    "General Tech": 39,
     "IT/Infrastructure": 1,
-    "Data Science/AI": 12,
+    "Data Science/AI": 14,
     "Product": 2
   },
-  "candidates_found": 315,
-  "dropped_non_tech": 204,
+  "candidates_found": 320,
+  "dropped_non_tech": 210,
   "dropped_non_tech_examples": [
     "ABB: ABB Discovery Program - Commercial Operations [workday]",
     "ABB: Discovery Program - Power Reliability [workday]",
     "AIG: Shaping AIG’s Future Leaders [crawl]",
+    "Acadia Pharmaceuticals: 2027 Summer Internship Opportunities – Join Our Talent Community [crawl]",
+    "Acadia Pharmaceuticals: 2027 Summer Internship Program – Join Our Talent Community [crawl]",
+    "Acadia Pharmaceuticals: Internship Eligibility [crawl]",
     "Accenture: Early Talent Programs [crawl]",
     "Accenture: Elevate to Innovate Externship [crawl]",
     "Accenture: Student Leadership Program [crawl]",
@@ -68,7 +71,6 @@
     "BlackRock: Placement Programme [crawl]",
     "BlackRock: Singapore Insight Experience [crawl]",
     "BlackRock: Spring Insight Event [crawl]",
-    "Blackstone: 2027 Blackstone APAC Future Leaders Program (Online) [workday]",
     "Blackstone: EMEA Future Leaders Spring Insight Programme (2027) [curated]",
     "CHS: Intern spotlight: Allison Engelhart prepares for an ag career [crawl]",
     "CVS Health: Aetna/CVS Health Virtual Underwriting Externship Program - Intro to Insurance & Underwriting [workday]",
@@ -79,14 +81,15 @@
     "Carroll University: Music Scholarships and Awards — Incoming First-Year Students, Fall 2027 [curated]",
     "Cerity Partners: Cerity Partners Ventures College | Externship [workday]",
     "Citadel / Citadel Securities: Discover — EMEA (2027) [curated]",
-    "Citadel / Citadel Securities: Discover — U.S. (2027) [curated]",
-    "Citadel Securities: Discover — Hong Kong (2027) [curated]",
+    "Citadel: Discover Citadel [crawl]",
+    "Citadel: Programs and Events [crawl]",
     "Citi: Citi Insight Program Hosted by the Black Heritage Network [crawl]",
     "Citi: Citi Insight Program Hosted by the Social Mobility Network [crawl]",
     "Citi: D1 Athlete Development Program [crawl]",
     "Citi: Freshman Discovery [crawl]",
     "Citi: Pre-Internships [crawl]",
     "Citi: Program Applications and Event Registration [crawl]",
+    "Cleveland Clinic: Nurse Associate Externship Gives Students Real-World Experience [crawl]",
     "CoxHealth: Nursing Externship [crawl]",
     "CoxHealth: Nursing Externships [crawl]",
     "Delta Dental of Iowa: Data Analysis Intern — Insure Your Future, Summer 2027 — Insurance / risk management / data analytics / statistics / financial reporting: Underwriting and actuarial exposure through risk/pricing analysis, data queries, project assignments and presentations; includes Insure Your Future leadership and networking. Pay amount and internship end date are not published. Eligibility: Currently enrolled college freshman or sophomore pursuing a bachelor’s degree in Data Analytics, Risk Management, Financial Reporting, Statistics or a related field; GPA 3.0+ verified by transcript; intermediate Excel and Microsoft Office skills; available for programme leadership/networking events. Deadline: No employer closing date published (current application verified) [curated]",
@@ -94,19 +97,21 @@
     "Deutsche Bank: Insight Programmes [crawl]",
     "Disney: Explore Program Roles [crawl]",
     "Dominion Energy: Careers in Energy Student Conference [crawl]",
-    "Dominion Energy: Intern - Electric Transmission Services [crawl]",
-    "Dominion Energy: Intern - Urquhart Station Mechanical Maintenance [crawl]",
+    "Dominion Energy: Intern - Instrument Technician Power Generation (Surry, VA) [crawl]",
+    "Dominion Energy: Intern - System Protection Technician (North Anna Pwr Station) [crawl]",
     "Elanco: Emerging Leaders Program [crawl]",
     "Emory University: Oxford Student Programs [crawl]",
     "Emory University: Transfer Student Orientation Programs [crawl]",
     "Emory University: Transfer Student Programs [crawl]",
     "Empower: Internship FAQs [crawl]",
     "Eversheds Sutherland: First-Year Law / Second-Year Non-Law Virtual Open Day (2027) [curated]",
+    "Expedia Group: Intern - Business Development Associate [crawl]",
     "Fairlife: RELEVANT EXPERIENCE\u0003 [crawl]",
     "Fortrea: Externship program [crawl]",
     "Frontier Economics: A-Level Insight Day [crawl]",
-    "Geisinger: Nursing Student Summer Externship - Apply here for Interventional Radiology [workday]",
-    "Geisinger: Nursing Student Summer Externship - RN Operating Room - Ambulatory Surgery [workday]",
+    "GE Vernova: GE Vernova Materials Management Internship - Summer 2027 [crawl]",
+    "Geisinger: Nursing Student Summer Externship - RN Cancer Center [workday]",
+    "Geisinger: Nursing Student Summer Externship - RN Cardiac Studies/Rehab [workday]",
     "Geisinger: Nursing Student Summer Externship- Apply here for all locations! [workday]",
     "Gibson Dunn: London First-Year Insight Days — In-Person / Virtual (2027) [curated]",
     "Gilead Sciences: Gain Real World Experience [crawl]",
@@ -117,9 +122,6 @@
     "Goldman Sachs: Emerging Leaders Series [manual]",
     "Hagan Scholarship Foundation: Hagan Scholarship — Incoming College Freshmen, 2027–2028 [curated]",
     "Houlihan Lokey: Investment Banking Insight Day — Corporate Finance (2026) [curated]",
-    "Howard University: Externship/Practicum [crawl]",
-    "Howard University: Parent & Family Program [crawl]",
-    "Howard University: Tuition Rebate Program [crawl]",
     "Howden: Insight programmes [crawl]",
     "Icahn School of Medicine at Mount Sinai: FlexMed Early Assurance Program — 2027 Application [curated]",
     "Insight Partners: Inclusion by Insight Virtual Summit (2027) [curated]",
@@ -145,7 +147,6 @@
     "Liberty Mutual: Unite Summit [crawl]",
     "Lincoln International: Sophomore Job Shadow Program (2026) [curated]",
     "Lincoln International: Women in Finance Workshop (2026) [curated]",
-    "Louisiana State University (LSU): Freshman Admission Counselor [workday]",
     "MarketAxess: Future Women in Fintech Program: a reflection [crawl]",
     "Montana State University Honors College: Presidential Scholarship — Incoming First-Year Students, Fall 2027 [curated]",
     "Newrez: TRAIL Rising Leaders Program - Digital Marketing [workday]",
@@ -153,7 +154,10 @@
     "North Carolina Central University: Cheatham-White Scholarship (Incoming Fall 2027 Freshmen) [curated]",
     "Northeastern State University Foundation: Incoming Freshman Foundation Scholarships — 2027–2028 [curated]",
     "Northeastern University: Step 2. Explore Program Options [crawl]",
+    "Northwell Health: 2027 Nursing Externship Dates [crawl]",
+    "Northwell Health: Externships, Fellowships and Nurse Residency Programs [crawl]",
     "Northwell Health: Nurse Externship [crawl]",
+    "Northwell Health: Summer nurse externship [crawl]",
     "Novogradac & Company: 2027 Summer Leadership Program — Atlanta/Alpharetta [curated]",
     "OpenAI: Senior Legal Discovery Program Manager [crawl]",
     "Optiver: FutureFocus: Quants (2027) [curated]",
@@ -170,12 +174,11 @@
     "PlayStation: Character TD (Rigging) Intern- Undergraduate [crawl]",
     "PlayStation: Concept Art Intern- Undergraduate [crawl]",
     "PlayStation: Internship program [crawl]",
-    "Point72: 2027 Point72 Academy Spring Insight Programme – UK [greenhouse]",
-    "Point72: Academy Spring Insight Programme — UK (2027) [curated]",
     "RMIT University / George Alexander Foundation: George Alexander Foundation Scholarship — First Year of Tertiary Study, 2027 [curated]",
     "Rochester Regional Health: New Graduate Registered Nurse Perioperative Explore Program [crawl]",
     "Rochester Regional Health: New Graduate Registered Nurse: Perioperative Explore Program - Unity Hospital [crawl]",
     "Rochester Regional Health: Perioperative EXPLORE Program [crawl]",
+    "SAP: STAR — Business Focus, Spring/Summer 2027 (Newtown Square) (Paid multi-year rotations; first-/second-year focus at typical four-year institutions; current bachelor’s in MIS/Business or related; Philadelphia-area university; at least two full school years remaining; 3 on-site days/week; 10–20 hours/week in school, 40 in summer; work authorization) [curated]",
     "Saint Leo University: First Year Experience [crawl]",
     "San Francisco State University / Genentech Foundation: Genentech Foundation Freshman Scholarship — Incoming Fall 2027 Biology / Chemistry / Biochemistry [curated]",
     "Sandhills Global: Career & Internships - Sales & Marketing [crawl]",
@@ -201,6 +204,9 @@
     "St. Luke's University Health Network: Student Nurse Extern II-Summer Externship 2027 (Full Time) [workday]",
     "Stifel: Emerging Leaders Webinar (October 2026) [curated]",
     "Susquehanna: Discovery — Equity + Macro Research (2027) [curated]",
+    "Susquehanna: Discovery — Quantitative Trading & Strategy Development (2027) [curated]",
+    "Susquehanna: Hong Kong Equity Research Discovery Program: April 2027 [crawl]",
+    "Susquehanna: Hong Kong Trading Operations Discovery Program: April 2027 [crawl]",
     "Tandem Diabetes Care: Emerging Leaders [crawl]",
     "The Coca-Cola Company: HBCU Externship [crawl]",
     "The Coca-Cola Company: The Best Companies for Future Leaders 2025 Time/Statista [crawl]",
@@ -215,23 +221,17 @@
     "The Hartford: Internships and Early Career Programs – Sophomore Year [crawl]",
     "Thoughtworks: Thoughtworks University: Preparing future leaders [crawl]",
     "Touro College of Pharmacy / Touro University: RxPLORE Summer Academy — First- and Second-Year College Students, 2027 [curated]",
-    "Trimble: Video Production Intern [crawl]",
     "UNCF / Fidelity Investments: Fidelity Scholars Bachelor’s Degree Program (Incoming 2027–2028 Freshmen) [curated]",
     "USAA: Finance Future Leaders Program | Life SFO [crawl]",
     "University of Minnesota Twin Cities — Pre-Health Student Resource Center: Health Profession Pathways — Spring 2027 First-Year Cohort [curated]",
     "University of North Texas / Terry Foundation: Terry Freshman Scholarship — Fall 2027 [curated]",
-    "Vanguard: College to Corporate (C2C) Internship Program [crawl]",
-    "Vanguard: North Star Sophomore Experiential Learning Program [crawl]",
-    "Weiss Asset Management: Underclassmen Fellowship — January 2027 [curated]",
-    "Wellmark Blue Cross and Blue Shield: Health Services Operations & Systems Internship — Insure Your Future, Summer 2027 — Business administration / business process management / health insurance / management information systems: Support population-health systems and business operations, including process documentation, configuration/data tasks, error reporting and regulatory/accreditation tracking. Summer 2027 internship; compensation and duration in weeks are not stated in the role. Eligibility: Current college sophomore studying MIS/CIS, Business Process Management, Business Administration or a related programme. No immigration sponsorship now or in the future; the posting explicitly excludes F-1 CPT/OPT and other listed visa-related work authorization. Deadline: No employer closing date published (current application verified) [curated]",
-    "Wellmark Blue Cross and Blue Shield: Human Resources Internship — Insure Your Future, Summer 2027 — Human resources / business administration / communications / journalism / marketing: Work on recruitment, onboarding, professional development and benefits projects, plus research, communications and internship programme coordination. Summer 2027 internship; compensation and duration in weeks are not stated in the role. Eligibility: Current college sophomore pursuing a bachelor’s degree in Human Resources, Business Administration, Communications, Journalism, Marketing or a related programme. No immigration sponsorship now or in the future; the posting explicitly excludes F-1 CPT/OPT and other listed visa-related work authorization. Deadline: No employer closing date published (current application verified) [curated]",
-    "Western Kentucky University: Potter College Creative Arts Scholarship — Incoming Freshman Creative Writing Track (2027–28) [curated]"
+    "Vanguard: College to Corporate (C2C) Internship Program [crawl]"
   ],
   "companies_in_universe": 3204,
-  "pages_crawled": 12089,
+  "pages_crawled": 11826,
   "tasks": 4463,
   "tasks_skipped_time_budget": 0,
-  "tasks_failed": 136,
+  "tasks_failed": 128,
   "failures": [
     {
       "target": "board: Activision-Blizzard",
@@ -246,17 +246,17 @@
     {
       "target": "board: Age of Learning",
       "url": "https://jobs.lever.co/aofl",
-      "error": "HTTP 404 from https://api.lever.co/v0/postings/aofl?mode=json"
-    },
-    {
-      "target": "board: AIG",
-      "url": "https://aig.wd1.myworkdayjobs.com/aig",
-      "error": "HTTP 502 from https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/aig/jobs"
+      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
     },
     {
       "target": "board: Amplify",
       "url": "https://amplify.wd1.myworkdayjobs.com/Amplify_Careers",
       "error": "HTTP 403 from https://amplify.wd1.myworkdayjobs.com/wday/cxs/amplify/Amplify_Careers/jobs"
+    },
+    {
+      "target": "board: Anduril",
+      "url": "https://boards.greenhouse.io/andurilindustries",
+      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
     },
     {
       "target": "board: Applied Intuition",
@@ -272,6 +272,11 @@
       "target": "board: Arine",
       "url": "https://boards.greenhouse.io/arine",
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/arine/jobs"
+    },
+    {
+      "target": "board: ASML",
+      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1",
+      "error": "APIRequestContext.post: socket hang up (ECONNRESET)"
     },
     {
       "target": "board: Atlas Energy Solutions",
@@ -297,6 +302,11 @@
       "target": "board: Beta Technologies",
       "url": "https://jobs.lever.co/beta",
       "error": "HTTP 404 from https://api.lever.co/v0/postings/beta?mode=json"
+    },
+    {
+      "target": "board: Blue Cross and Blue Shield of North Carolina",
+      "url": "https://bcbsnc.wd5.myworkdayjobs.com/bcbsnc",
+      "error": "HTTP 502 from https://bcbsnc.wd5.myworkdayjobs.com/wday/cxs/bcbsnc/bcbsnc/jobs"
     },
     {
       "target": "board: Breeze Airways",
@@ -344,19 +354,9 @@
       "error": "HTTP 422 from https://osv-chegg.wd5.myworkdayjobs.com/wday/cxs/osv-chegg/Chegg/jobs"
     },
     {
-      "target": "board: CLEAResult",
-      "url": "https://clearesult.wd1.myworkdayjobs.com/CLEAResult_External_Careers",
-      "error": "APIRequestContext.post: Timeout 20000ms exceeded."
-    },
-    {
       "target": "board: CliftonLarsonAllen",
       "url": "https://cliftonlarsonallen.wd1.myworkdayjobs.com/CLA",
       "error": "HTTP 422 from https://cliftonlarsonallen.wd1.myworkdayjobs.com/wday/cxs/cliftonlarsonallen/CLA/jobs"
-    },
-    {
-      "target": "board: CLO Virtual Fashion",
-      "url": "https://jobs.lever.co/clovirtualfashion",
-      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
     },
     {
       "target": "board: Coinbase",
@@ -374,9 +374,9 @@
       "error": "HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/conductorone"
     },
     {
-      "target": "board: Curtiss-Wright",
-      "url": "https://curtisswright.wd1.myworkdayjobs.com/cw_external_career_site",
-      "error": "APIRequestContext.post: Timeout 20000ms exceeded."
+      "target": "board: Crest Industries",
+      "url": "https://jobs.lever.co/crestoperations",
+      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
     },
     {
       "target": "board: Cystic Fibrosis Foundation",
@@ -429,11 +429,6 @@
       "error": "HTTP 422 from https://vhr-epri.wd1.myworkdayjobs.com/wday/cxs/vhr-epri/epricareers/jobs"
     },
     {
-      "target": "board: EQ Bank",
-      "url": "https://jobs.lever.co/eqbank",
-      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
-    },
-    {
       "target": "board: Fabletics",
       "url": "https://justfab.wd1.myworkdayjobs.com/fabletics",
       "error": "HTTP 422 from https://justfab.wd1.myworkdayjobs.com/wday/cxs/justfab/fabletics/jobs"
@@ -447,11 +442,6 @@
       "target": "board: FanThreeSixty",
       "url": "https://osv-tifec.wd5.myworkdayjobs.com/fanthreesixty",
       "error": "HTTP 422 from https://osv-tifec.wd5.myworkdayjobs.com/wday/cxs/osv-tifec/fanthreesixty/jobs"
-    },
-    {
-      "target": "board: Farfetch",
-      "url": "https://jobs.lever.co/farfetch",
-      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
     },
     {
       "target": "board: Firetiger",
@@ -494,14 +484,14 @@
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/glossgenius/jobs"
     },
     {
-      "target": "board: Grand Canyon University",
-      "url": "https://gcu.wd1.myworkdayjobs.com/GCU",
-      "error": "HTTP 502 from https://gcu.wd1.myworkdayjobs.com/wday/cxs/gcu/GCU/jobs"
+      "target": "board: Graybar",
+      "url": "https://graybar.wd1.myworkdayjobs.com/Careers",
+      "error": "APIRequestContext.post: Timeout 20000ms exceeded."
     },
     {
-      "target": "board: Healthfirst",
-      "url": "https://healthfirst.wd1.myworkdayjobs.com/healthfirst",
-      "error": "APIRequestContext.post: Timeout 20000ms exceeded."
+      "target": "board: Great Gray",
+      "url": "https://jobs.lever.co/great-gray-group",
+      "error": "HTTP 502 from https://api.lever.co/v0/postings/great-gray-group?mode=json"
     },
     {
       "target": "board: Hex Technologies",
@@ -514,11 +504,6 @@
       "error": "HTTP 403 from https://gtsgbu.wd3.myworkdayjobs.com/wday/cxs/gtsgbu/Careers/jobs"
     },
     {
-      "target": "board: HRL Laboratories",
-      "url": "https://jobs.lever.co/dodmg",
-      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
-    },
-    {
       "target": "board: IA Collaborative",
       "url": "https://jobs.ashbyhq.com/iacollaborative",
       "error": "HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/iacollaborative"
@@ -527,11 +512,6 @@
       "target": "board: IDEXX",
       "url": "https://idexx.wd1.myworkdayjobs.com/IDEXX",
       "error": "HTTP 422 from https://idexx.wd1.myworkdayjobs.com/wday/cxs/idexx/IDEXX/jobs"
-    },
-    {
-      "target": "board: IGS Energy",
-      "url": "https://igsenergy.wd1.myworkdayjobs.com/IGS",
-      "error": "APIRequestContext.post: Timeout 20000ms exceeded."
     },
     {
       "target": "board: iHerb",
@@ -547,11 +527,6 @@
       "target": "board: Inspiration Commerce Group",
       "url": "https://jobs.ashbyhq.com/inspiration-commerce-group",
       "error": "HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/inspiration-commerce-group"
-    },
-    {
-      "target": "board: Integrity",
-      "url": "https://integritymarketing.wd1.myworkdayjobs.com/Integrity",
-      "error": "APIRequestContext.post: Timeout 20000ms exceeded."
     },
     {
       "target": "board: Intel",
@@ -579,9 +554,9 @@
       "error": "HTTP 422 from https://activision.wd1.myworkdayjobs.com/wday/cxs/activision/King_External_Careers/jobs"
     },
     {
-      "target": "board: Lamb Weston",
-      "url": "https://lambweston.wd1.myworkdayjobs.com/CTE",
-      "error": "APIRequestContext.post: Timeout 20000ms exceeded."
+      "target": "board: Larian Studios",
+      "url": "https://jobs.lever.co/larian",
+      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
     },
     {
       "target": "board: Latitude.io",
@@ -609,6 +584,11 @@
       "error": "HTTP 403 from https://liveramp.wd5.myworkdayjobs.com/wday/cxs/liveramp/LiveRampCareers/jobs"
     },
     {
+      "target": "board: LTA Research",
+      "url": "https://jobs.lever.co/ltaresearch",
+      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
+    },
+    {
       "target": "board: Mach Industries",
       "url": "https://jobs.ashbyhq.com/mach",
       "error": "HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/mach"
@@ -634,9 +614,9 @@
       "error": "HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/maximor"
     },
     {
-      "target": "board: McAfee",
-      "url": "https://mcafee.wd1.myworkdayjobs.com/external",
-      "error": "HTTP 502 from https://mcafee.wd1.myworkdayjobs.com/wday/cxs/mcafee/external/jobs"
+      "target": "board: Medtronic",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers",
+      "error": "HTTP 502 from https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/redeploymentmedtroniccareers/jobs"
     },
     {
       "target": "board: Memphis Meats",
@@ -654,11 +634,6 @@
       "error": "HTTP 404 from https://nrel.wd5.myworkdayjobs.com/wday/cxs/nrel/nrel/jobs"
     },
     {
-      "target": "board: NCR Voyix",
-      "url": "https://ncr.wd1.myworkdayjobs.com/ext_non_us",
-      "error": "APIRequestContext.post: Timeout 20000ms exceeded."
-    },
-    {
       "target": "board: Netflix",
       "url": "https://netflix.wd1.myworkdayjobs.com/Netflix",
       "error": "HTTP 422 from https://netflix.wd1.myworkdayjobs.com/wday/cxs/netflix/Netflix/jobs"
@@ -669,19 +644,9 @@
       "error": "HTTP 422 from https://nio.wd3.myworkdayjobs.com/wday/cxs/nio/NIO_Careers/jobs"
     },
     {
-      "target": "board: NVIDIA",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-      "error": "APIRequestContext.post: Timeout 20000ms exceeded."
-    },
-    {
       "target": "board: NXP Semiconductors",
       "url": "https://nxp.wd3.myworkdayjobs.com/careers",
       "error": "HTTP 422 from https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
-    },
-    {
-      "target": "board: O'Reilly Auto Parts",
-      "url": "https://oreillyauto.wd1.myworkdayjobs.com/oreilly",
-      "error": "APIRequestContext.post: Timeout 20000ms exceeded."
     },
     {
       "target": "board: Odin Dynamics, Inc",
@@ -724,14 +689,19 @@
       "error": "HTTP 422 from https://vhr-pbs.wd5.myworkdayjobs.com/wday/cxs/vhr-pbs/PBSCareers/jobs"
     },
     {
-      "target": "board: Plastipak",
-      "url": "https://plastipak.wd1.myworkdayjobs.com/Plastipak",
-      "error": "HTTP 502 from https://plastipak.wd1.myworkdayjobs.com/wday/cxs/plastipak/Plastipak/jobs"
+      "target": "board: Penta Group",
+      "url": "https://jobs.lever.co/pentagrp",
+      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
     },
     {
       "target": "board: Plexus",
       "url": "https://plexus.wd5.myworkdayjobs.com/Plexus_Careers",
       "error": "HTTP 422 from https://plexus.wd5.myworkdayjobs.com/wday/cxs/plexus/Plexus_Careers/jobs"
+    },
+    {
+      "target": "board: Pluralsight",
+      "url": "https://pluralsight.wd1.myworkdayjobs.com/Careers",
+      "error": "HTTP 502 from https://pluralsight.wd1.myworkdayjobs.com/wday/cxs/pluralsight/Careers/jobs"
     },
     {
       "target": "board: Postman",
@@ -764,16 +734,6 @@
       "error": "HTTP 422 from https://vhr-genband.wd1.myworkdayjobs.com/wday/cxs/vhr-genband/ribboncareers/jobs"
     },
     {
-      "target": "board: Rogers Behavioral Health",
-      "url": "https://rogersbh.wd1.myworkdayjobs.com/rbhcareer",
-      "error": "APIRequestContext.post: Timeout 20000ms exceeded."
-    },
-    {
-      "target": "board: S&P Global",
-      "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers",
-      "error": "HTTP 502 from https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs"
-    },
-    {
       "target": "board: Sallie Mae",
       "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers",
       "error": "HTTP 422 from https://sallie-mae.wd5.myworkdayjobs.com/wday/cxs/sallie-mae/Careers/jobs"
@@ -799,9 +759,14 @@
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/seamlessai/jobs"
     },
     {
-      "target": "board: SpaceX",
-      "url": "https://boards.greenhouse.io/spacex",
+      "target": "board: Skyways",
+      "url": "https://jobs.lever.co/skyways",
       "error": "APIRequestContext.get: Timeout 20000ms exceeded."
+    },
+    {
+      "target": "board: Sonos",
+      "url": "https://sonos.wd1.myworkdayjobs.com/Sonos",
+      "error": "HTTP 502 from https://sonos.wd1.myworkdayjobs.com/wday/cxs/sonos/Sonos/jobs"
     },
     {
       "target": "board: Squarepoint Capital",
@@ -809,14 +774,14 @@
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/embed/jobs"
     },
     {
-      "target": "board: Stand Together",
-      "url": "https://jobs.lever.co/standtogether",
-      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
-    },
-    {
       "target": "board: StepStone Group",
       "url": "https://boards.greenhouse.io/embed",
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/embed/jobs"
+    },
+    {
+      "target": "board: SunSource",
+      "url": "https://jobs.lever.co/sunsrce",
+      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
     },
     {
       "target": "board: Superbet",
@@ -844,11 +809,6 @@
       "error": "HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/tilderesearch"
     },
     {
-      "target": "board: TMX Group",
-      "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers",
-      "error": "APIRequestContext.post: Timeout 20000ms exceeded."
-    },
-    {
       "target": "board: Toast",
       "url": "https://boards.greenhouse.io/embed",
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/embed/jobs"
@@ -862,11 +822,6 @@
       "target": "board: Tuesday Lab",
       "url": "https://jobs.ashbyhq.com/tuesday-lab",
       "error": "HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/tuesday-lab"
-    },
-    {
-      "target": "board: United Parcel Service (UPS)",
-      "url": "https://hcmportal.wd5.myworkdayjobs.com/Search",
-      "error": "HTTP 502 from https://hcmportal.wd5.myworkdayjobs.com/wday/cxs/hcmportal/Search/jobs"
     },
     {
       "target": "board: United Therapeutics Corporation",
@@ -884,11 +839,6 @@
       "error": "HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/veeda-labs"
     },
     {
-      "target": "board: Veeva Systems",
-      "url": "https://jobs.lever.co/veeva",
-      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
-    },
-    {
       "target": "board: Vise",
       "url": "https://boards.greenhouse.io/viseai",
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/viseai/jobs"
@@ -897,6 +847,11 @@
       "target": "board: Visier Solutions",
       "url": "https://boards.greenhouse.io/visiersolutionsinc",
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/visiersolutionsinc/jobs"
+    },
+    {
+      "target": "board: Wade Trim",
+      "url": "https://jobs.lever.co/wadetrim",
+      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
     },
     {
       "target": "board: WhatNot",
@@ -912,6 +867,11 @@
       "target": "board: Withum",
       "url": "https://boards.greenhouse.io/campusopportunities",
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/campusopportunities/jobs"
+    },
+    {
+      "target": "board: Xcimer Energy",
+      "url": "https://jobs.lever.co/xcimer",
+      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
     }
   ]
 }
