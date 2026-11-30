@@ -1,33 +1,31 @@
 {
-  "generated_at": "2026-11-23T21:02:49+00:00",
-  "duration_min": 84.3,
-  "programs": 103,
-  "companies_with_programs": 69,
+  "generated_at": "2026-11-30T21:47:53+00:00",
+  "duration_min": 69.2,
+  "programs": 107,
+  "companies_with_programs": 72,
   "by_source": {
-    "crawl": 46,
+    "crawl": 51,
     "curated": 50,
     "workday": 4,
-    "manual": 2,
-    "ashby": 1
+    "manual": 2
   },
   "by_status": {
-    "Unknown": 70,
+    "Unknown": 73,
     "Open": 28,
     "Rolling": 1,
-    "Closed": 4
+    "Closed": 5
   },
   "by_field": {
-    "Software Engineering": 48,
+    "Software Engineering": 52,
     "General Tech": 41,
     "IT/Infrastructure": 1,
-    "Data Science/AI": 11,
-    "Product": 2
+    "Data Science/AI": 10,
+    "Product": 3
   },
-  "candidates_found": 307,
-  "dropped_non_tech": 202,
+  "candidates_found": 298,
+  "dropped_non_tech": 189,
   "dropped_non_tech_examples": [
-    "ABB: ABB Discovery Program - Commercial Operations [workday]",
-    "ABB: Discovery Program - Power Reliability [workday]",
+    "ABB: Discovery Program - R&D [workday]",
     "AIG: Shaping AIG’s Future Leaders [crawl]",
     "AIG: TIME Recognizes AIG Among the \"Best Companies for Future Leaders\" [crawl]",
     "Accenture: Early Talent Programs [crawl]",
@@ -57,10 +55,9 @@
     "BNY: PRE-INTERNSHIP PROGRAMS [crawl]",
     "BNY: PRE-INTERNSHIP PROGRAMS – FRESHMAN JUMPSTART [crawl]",
     "BNY: THE FUTURE LEADERS AT BNY [crawl]",
-    "BP: Azerbaijan Discovery Week 2027 [workday]",
     "BP: Early engagement programmes [crawl]",
+    "Baird: Firmwide Intern Program [crawl]",
     "Baird: Women in Equity Research Event (2026) [curated]",
-    "Baker Hughes: Emerging Leaders [crawl]",
     "Baker McKenzie: First Year Scheme 2027 [curated]",
     "Bank of America: Spring Insight Program(me) [crawl]",
     "Barclays: Discovery Programme [crawl]",
@@ -71,7 +68,6 @@
     "BlackRock: Singapore Insight Experience [crawl]",
     "BlackRock: Spring Insight Event [crawl]",
     "Blackstone: EMEA Future Leaders Spring Insight Programme (2027) [curated]",
-    "Business Insider: They're still in high school, but they have professional experience [crawl]",
     "CHS: Intern spotlight: Allison Engelhart prepares for an ag career [crawl]",
     "CVS Health: Aetna/CVS Health Virtual Underwriting Externship Program - Intro to Insurance & Underwriting [workday]",
     "Capital Group: Explore programs built around your potential [crawl]",
@@ -90,7 +86,6 @@
     "Citi: Pre-Internships [crawl]",
     "Citi: Program Applications and Event Registration [crawl]",
     "Cleveland Clinic: Nurse Associate Externship Gives Students Real-World Experience [crawl]",
-    "CommScope: Intern, Planning [crawl]",
     "CoxHealth: Nursing Externship [crawl]",
     "CoxHealth: Nursing Externships [crawl]",
     "Delta Dental of Iowa: Data Analysis Intern — Insure Your Future, Summer 2027 — Insurance / risk management / data analytics / statistics / financial reporting: Underwriting and actuarial exposure through risk/pricing analysis, data queries, project assignments and presentations; includes Insure Your Future leadership and networking. Pay amount and internship end date are not published. Eligibility: Currently enrolled college freshman or sophomore pursuing a bachelor’s degree in Data Analytics, Risk Management, Financial Reporting, Statistics or a related field; GPA 3.0+ verified by transcript; intermediate Excel and Microsoft Office skills; available for programme leadership/networking events. Deadline: No employer closing date published (current application verified) [curated]",
@@ -98,14 +93,12 @@
     "Deutsche Bank: Insight Programmes [crawl]",
     "Disney: Explore Program Roles [crawl]",
     "Dominion Energy: Careers in Energy Student Conference [crawl]",
-    "Dominion Energy: Intern - Instrument Technician Power Generation (Surry, VA) [crawl]",
     "Dominion Energy: Intern - Power Generation Instrument Technician [crawl]",
     "Elanco: Emerging Leaders Program [crawl]",
     "Emory University: Oxford Student Programs [crawl]",
-    "Emory University: Transfer Student Orientation Programs [crawl]",
-    "Emory University: Transfer Student Programs [crawl]",
     "Empower: Internship FAQs [crawl]",
     "Eversheds Sutherland: First-Year Law / Second-Year Non-Law Virtual Open Day (2027) [curated]",
+    "Expedia Group: 2027 Career Discovery Program - North Seattle College [workday]",
     "Expedia Group: Intern - Business Development Associate [crawl]",
     "Fairlife: RELEVANT EXPERIENCE\u0003 [crawl]",
     "Fortrea: Externship program [crawl]",
@@ -121,9 +114,11 @@
     "Goldman Sachs: Emerging Leaders Series [manual]",
     "Hagan Scholarship Foundation: Hagan Scholarship — Incoming College Freshmen, 2027–2028 [curated]",
     "Houlihan Lokey: Investment Banking Insight Day — Corporate Finance (2026) [curated]",
+    "Howard University: Explore Residence Halls [crawl]",
+    "Howard University: Externship/Practicum [crawl]",
     "Howard University: Parent & Family Program [crawl]",
+    "Howard University: Tuition Rebate Program [crawl]",
     "Howden: Insight programmes [crawl]",
-    "IKO: Building Future Leaders - Production Supervisor [workday]",
     "Icahn School of Medicine at Mount Sinai: FlexMed Early Assurance Program — 2027 Application [curated]",
     "Insight Partners: Inclusion by Insight Virtual Summit (2027) [curated]",
     "Intermountain Healthcare: Programs to further your career [crawl]",
@@ -155,18 +150,12 @@
     "North Carolina Central University: Cheatham-White Scholarship (Incoming Fall 2027 Freshmen) [curated]",
     "Northeastern State University Foundation: Incoming Freshman Foundation Scholarships — 2027–2028 [curated]",
     "Northeastern University: Step 2. Explore Program Options [crawl]",
-    "Northwell Health: 2027 Nursing Externship Dates [crawl]",
-    "Northwell Health: Development and Fundraising Internship [crawl]",
-    "Northwell Health: Externships, Fellowships and Nurse Residency Programs [crawl]",
-    "Northwell Health: Nurse Externship [crawl]",
-    "Northwell Health: Summer nurse externship [crawl]",
     "Novogradac & Company: 2027 Summer Leadership Program — Atlanta/Alpharetta [curated]",
-    "Nucor: Finance Intern [crawl]",
-    "OpenAI: Senior Legal Discovery Program Manager [crawl]",
     "Optiver: FutureFocus: Quants (2027) [curated]",
     "Oregon State Government: 2027 Spring, Summer & Fall Externship Program – Trial Division Student Law Clerk | Oregon Public Defense Commission (Medford, OR) [workday]",
     "Oregon State Government: 2027 Spring, Summer & Fall Externship Program – Trial Division Student Law Clerk | Oregon Public Defense Commission (Portland, OR) [workday]",
     "Oregon State Government: OPDC 2027 Spring, Summer & Fall Externship Program – Trial Division Student Law Clerk (Salem, OR) [workday]",
+    "Pearson: Avoiding the ‘Freshman Fifteen’ [crawl]",
     "PepsiCo: Future Leaders [crawl]",
     "Piper Sandler: Spring Week FAQ [crawl]",
     "Plante Moran: 2027 Expo — Summer Student Leadership Program [curated]",
@@ -199,6 +188,7 @@
     "Susquehanna: Discovery — Growth Equity (2027) [curated]",
     "Susquehanna: Discovery — Quantitative Trading & Strategy Development (2027) [curated]",
     "Tandem Diabetes Care: Emerging Leaders [crawl]",
+    "Texas A&M University System: First-Year Student Success Coordinator [workday]",
     "The Coca-Cola Company: HBCU Externship [crawl]",
     "The Coca-Cola Company: The Best Companies for Future Leaders 2025 Time/Statista [crawl]",
     "The Coca-Cola Company: The Best Companies for Future Leaders [crawl]",
@@ -218,9 +208,6 @@
     "University of North Texas / Terry Foundation: Terry Freshman Scholarship — Fall 2027 [curated]",
     "Vanguard: College to Corporate (C2C) Internship Program [crawl]",
     "Vanguard: North Star Sophomore Experiential Learning Program [crawl]",
-    "Wayfair: Program Overview [crawl]",
-    "Wayfair: Program Requirements [crawl]",
-    "Wayfair: The Experience [crawl]",
     "Weiss Asset Management: Underclassmen Fellowship — January 2027 [curated]",
     "Wellmark Blue Cross and Blue Shield: Health Services Operations & Systems Internship — Insure Your Future, Summer 2027 — Business administration / business process management / health insurance / management information systems: Support population-health systems and business operations, including process documentation, configuration/data tasks, error reporting and regulatory/accreditation tracking. Summer 2027 internship; compensation and duration in weeks are not stated in the role. Eligibility: Current college sophomore studying MIS/CIS, Business Process Management, Business Administration or a related programme. No immigration sponsorship now or in the future; the posting explicitly excludes F-1 CPT/OPT and other listed visa-related work authorization. Deadline: No employer closing date published (current application verified) [curated]",
     "Wellmark Blue Cross and Blue Shield: Human Resources Internship — Insure Your Future, Summer 2027 — Human resources / business administration / communications / journalism / marketing: Work on recruitment, onboarding, professional development and benefits projects, plus research, communications and internship programme coordination. Summer 2027 internship; compensation and duration in weeks are not stated in the role. Eligibility: Current college sophomore pursuing a bachelor’s degree in Human Resources, Business Administration, Communications, Journalism, Marketing or a related programme. No immigration sponsorship now or in the future; the posting explicitly excludes F-1 CPT/OPT and other listed visa-related work authorization. Deadline: No employer closing date published (current application verified) [curated]",
@@ -228,10 +215,10 @@
     "William Blair: Private Wealth Intern Program [crawl]"
   ],
   "companies_in_universe": 3204,
-  "pages_crawled": 11975,
+  "pages_crawled": 12507,
   "tasks": 4463,
   "tasks_skipped_time_budget": 0,
-  "tasks_failed": 118,
+  "tasks_failed": 121,
   "failures": [
     {
       "target": "board: Activision-Blizzard",
@@ -252,6 +239,16 @@
       "target": "board: Amplify",
       "url": "https://amplify.wd1.myworkdayjobs.com/Amplify_Careers",
       "error": "HTTP 403 from https://amplify.wd1.myworkdayjobs.com/wday/cxs/amplify/Amplify_Careers/jobs"
+    },
+    {
+      "target": "board: Anduril",
+      "url": "https://boards.greenhouse.io/andurilindustries",
+      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
+    },
+    {
+      "target": "board: Apera AI",
+      "url": "https://boards.greenhouse.io/aperaaiinc",
+      "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/aperaaiinc/jobs"
     },
     {
       "target": "board: Applied Intuition",
@@ -299,6 +296,11 @@
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/breezeairways/jobs"
     },
     {
+      "target": "board: Brightstar.AI",
+      "url": "https://jobs.ashbyhq.com/brightstar-ai",
+      "error": "HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/brightstar-ai"
+    },
+    {
       "target": "board: ButcherBox",
       "url": "https://jobs.lever.co/butcherbox",
       "error": "HTTP 404 from https://api.lever.co/v0/postings/butcherbox?mode=json"
@@ -337,11 +339,6 @@
       "target": "board: Chegg",
       "url": "https://osv-chegg.wd5.myworkdayjobs.com/Chegg",
       "error": "HTTP 422 from https://osv-chegg.wd5.myworkdayjobs.com/wday/cxs/osv-chegg/Chegg/jobs"
-    },
-    {
-      "target": "board: Cirque du Soleil",
-      "url": "https://jobs.lever.co/cirquedusoleil",
-      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
     },
     {
       "target": "board: CliftonLarsonAllen",
@@ -714,9 +711,14 @@
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/seamlessai/jobs"
     },
     {
-      "target": "board: SHEIN",
-      "url": "https://boards.greenhouse.io/shein",
-      "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/shein/jobs"
+      "target": "board: Secureframe",
+      "url": "https://jobs.lever.co/secureframe",
+      "error": "HTTP 404 from https://api.lever.co/v0/postings/secureframe?mode=json"
+    },
+    {
+      "target": "board: SpaceX",
+      "url": "https://boards.greenhouse.io/spacex",
+      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
     },
     {
       "target": "board: Squarepoint Capital",
@@ -737,11 +739,6 @@
       "target": "board: Symbotic",
       "url": "https://symbotic.wd1.myworkdayjobs.com/Symbotic",
       "error": "HTTP 422 from https://symbotic.wd1.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
-    },
-    {
-      "target": "board: Synthego",
-      "url": "https://jobs.lever.co/synthego",
-      "error": "HTTP 502 from https://api.lever.co/v0/postings/synthego?mode=json"
     },
     {
       "target": "board: Takeda",
@@ -789,11 +786,6 @@
       "error": "HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/veeda-labs"
     },
     {
-      "target": "board: Veeva Systems",
-      "url": "https://jobs.lever.co/veeva",
-      "error": "APIRequestContext.get: Timeout 20000ms exceeded."
-    },
-    {
       "target": "board: Verne Robotics",
       "url": "https://jobs.ashbyhq.com/Verne%20Robotics",
       "error": "HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/Verne%20Robotics"
@@ -822,6 +814,16 @@
       "target": "board: Withum",
       "url": "https://boards.greenhouse.io/campusopportunities",
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/campusopportunities/jobs"
+    },
+    {
+      "target": "crawl: D3 Embedded",
+      "url": "d3embedded.com",
+      "error": "TimeoutError"
+    },
+    {
+      "target": "crawl: Nutanix",
+      "url": "nutanix.com",
+      "error": "TimeoutError"
     }
   ]
 }
