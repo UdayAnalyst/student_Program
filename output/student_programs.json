@@ -1,5 +1,20 @@
 [
   {
+    "company_name": "Addleshaw Goddard",
+    "program_name": "Insight Days 2027 — Virtual plus In-Person London, Manchester and Edinburgh (England track: first-year law or first-/second-year non-law students; Ireland track: first- or second-year students in any discipline; Scotland track: first-/second-year law or third-/fourth-year non-law students; 3:00–6:00 PM sessions: London March 15, Edinburgh March 19, Manchester March 22, Virtual (Microsoft Teams) March 24, 2027; one Insight Day application per round; linked posting is the Virtual day — apply to other locations via separate postings)",
+    "target_audience": "Undergraduate",
+    "target_year": "Freshman/Sophomore/Senior",
+    "field": "Data Science/AI",
+    "application_link": "https://joinus.addleshawgoddard.com/jobs/2027-virtual-insight-day-london-england-united-kingdom-dublin-county-dublin-ireland-edinburgh-scotland-glasgow-leeds-manchester",
+    "status": "Open",
+    "description": "Insight Day Virtual or London / Manchester / Edinburgh, UK Deadline: January 29, 2027 (12:00 PM GMT).",
+    "term": "",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://joinus.addleshawgoddard.com/jobs/2027-virtual-insight-day-london-england-united-kingdom-dublin-county-dublin-ireland-edinburgh-scotland-glasgow-leeds-manchester",
+    "scraped_at": "2026-12-15T04:14:34+00:00"
+  },
+  {
     "company_name": "Advanced Space",
     "program_name": "Internship Kickoff",
     "target_audience": "Undergraduate",
@@ -11,8 +26,8 @@
     "term": "",
     "location": "",
     "source": "crawl",
-    "source_url": "https://advancedspace.com/intern/",
-    "scraped_at": "2026-12-07T21:16:05+00:00"
+    "source_url": "https://advancedspace.com/intern/?doing_wp_cron=1797308504.5223109722137451171875",
+    "scraped_at": "2026-12-15T04:21:45+00:00"
   },
   {
     "company_name": "Advocate Health Care",
@@ -27,7 +42,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://careers.advocatehealth.org/allied-health/allied-health-students/",
-    "scraped_at": "2026-12-07T21:15:52+00:00"
+    "scraped_at": "2026-12-15T04:21:27+00:00"
   },
   {
     "company_name": "Advocate Health Care",
@@ -42,7 +57,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://careers.advocatehealth.org/allied-health/allied-health-students/",
-    "scraped_at": "2026-12-07T21:15:52+00:00"
+    "scraped_at": "2026-12-15T04:21:27+00:00"
   },
   {
     "company_name": "Alcon",
@@ -57,22 +72,22 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.alcon.com/careers/early-careers/",
-    "scraped_at": "2026-12-07T21:16:09+00:00"
+    "scraped_at": "2026-12-15T04:21:54+00:00"
   },
   {
-    "company_name": "AstraZeneca",
-    "program_name": "Program Opportunities and Participating Sites",
+    "company_name": "AQR Capital Management",
+    "program_name": "AQR Discovery — Early Engagement Program (2027)",
     "target_audience": "Undergraduate",
-    "target_year": "Freshman/Sophomore/Junior/Senior",
+    "target_year": "Sophomore",
     "field": "Software Engineering",
-    "application_link": "https://astrazeneca.eightfold.ai/careers/join?domain=astrazeneca.com&hl=en",
-    "status": "Unknown",
-    "description": "Our program is designed for undergraduate (freshman, sophomore, junior, senior), masters-level, and doctoral students. We offer opportunities across ten sites and seek diverse backgrounds including majors in the following areas.",
-    "term": "",
+    "application_link": "https://careers.aqr.com/jobs/open-positions/greenwich-ct/aqr-discovery-early-engagement-program/8477645?gh_jid=8477645",
+    "status": "Open",
+    "description": "One-day on-site quantitative-finance insight event on Friday, February 26, 2027 (8:30 AM–5:00 PM ET): firm overview, Research / Portfolio Implementation / Trading deep dives, applied analytics talk and networking with researchers and former interns (Current undergraduate sophomores graduating…",
+    "term": "Spring 2029",
     "location": "",
-    "source": "crawl",
-    "source_url": "https://careers.astrazeneca.com/student-worker-and-internships-us",
-    "scraped_at": "2026-12-07T21:19:49+00:00"
+    "source": "curated",
+    "source_url": "https://careers.aqr.com/jobs/open-positions/greenwich-ct/aqr-discovery-early-engagement-program/8477645?gh_jid=8477645",
+    "scraped_at": "2026-12-15T04:14:59+00:00"
   },
   {
     "company_name": "Atrium Health",
@@ -87,7 +102,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://careers.advocatehealth.org/allied-health/allied-health-students/",
-    "scraped_at": "2026-12-07T21:18:36+00:00"
+    "scraped_at": "2026-12-15T04:25:15+00:00"
   },
   {
     "company_name": "Atrium Health",
@@ -102,22 +117,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://careers.advocatehealth.org/allied-health/allied-health-students/",
-    "scraped_at": "2026-12-07T21:18:36+00:00"
-  },
-  {
-    "company_name": "BAE Systems",
-    "program_name": "Systems Engineering Intern II — Summer 2027 (Current Sophomores; Complete 2nd Undergraduate Year Before Summer 2027; EE/ME/SWE or Related; U.S. Citizen; Secret Clearance Eligible; Paid; No Relocation)",
-    "target_audience": "Undergraduate",
-    "target_year": "Sophomore",
-    "field": "Software Engineering",
-    "application_link": "https://jobs.baesystems.com/global/en/job/128225BR/Systems-Engineering-Intern-II-Summer-2027-NH-Onsite",
-    "status": "Open",
-    "description": "Nashua / Hudson / Manchester / Merrimack, NH (on-site) Deadline: No deadline published (open until filled or qualified pool identified).",
-    "term": "Summer 2027",
-    "location": "",
-    "source": "curated",
-    "source_url": "https://jobs.baesystems.com/global/en/job/128225BR/Systems-Engineering-Intern-II-Summer-2027-NH-Onsite",
-    "scraped_at": "2026-12-07T21:09:56+00:00"
+    "scraped_at": "2026-12-15T04:25:15+00:00"
   },
   {
     "company_name": "Bank of America",
@@ -132,22 +132,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://careers.bankofamerica.com/en-us/students/campus-experience",
-    "scraped_at": "2026-12-07T21:09:57+00:00"
-  },
-  {
-    "company_name": "BNY",
-    "program_name": "SOPHOMORE SUMMIT",
-    "target_audience": "Undergraduate",
-    "target_year": "Sophomore",
-    "field": "Software Engineering",
-    "application_link": "https://www.bny.com/corporate/global/en/about-us/careers/students/pre-internship.html",
-    "status": "Unknown",
-    "description": "A virtual summer experience consisting of three dynamic sessions across six weeks, designed to equip participants with the skills and knowledge needed to help launch your career in the financial services industry. Program Highlights: Discover Your Career Path: Explore the many areas of financial…",
-    "term": "",
-    "location": "",
-    "source": "crawl",
-    "source_url": "https://www.bny.com/corporate/global/en/about-us/careers/students/pre-internship.html",
-    "scraped_at": "2026-12-07T21:10:30+00:00"
+    "scraped_at": "2026-12-15T04:14:33+00:00"
   },
   {
     "company_name": "Capital One",
@@ -162,13 +147,13 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.capitalonecareers.com/early-internships-program",
-    "scraped_at": "2026-12-07T21:09:54+00:00"
+    "scraped_at": "2026-12-15T04:14:31+00:00"
   },
   {
     "company_name": "Capital One",
     "program_name": "Capital One’s Tech Summit",
     "target_audience": "Undergraduate",
-    "target_year": "Freshman/Sophomore/Senior",
+    "target_year": "Freshman/Sophomore",
     "field": "Software Engineering",
     "application_link": "https://www.capitalonecareers.com/get-ahead-with-early-career-programs-for-students",
     "status": "Unknown",
@@ -177,7 +162,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.capitalonecareers.com/get-ahead-with-early-career-programs-for-students",
-    "scraped_at": "2026-12-07T21:09:56+00:00"
+    "scraped_at": "2026-12-15T04:14:32+00:00"
   },
   {
     "company_name": "Capital One",
@@ -192,14 +177,14 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.capitalonecareers.com/your-guide-to-capital-one-internships-101-cdev-work",
-    "scraped_at": "2026-12-07T21:10:37+00:00"
+    "scraped_at": "2026-12-15T04:15:40+00:00"
   },
   {
     "company_name": "Citadel",
     "program_name": "Citadel Launch",
     "target_audience": "All",
-    "target_year": "Freshman/Sophomore",
-    "field": "Software Engineering",
+    "target_year": "All",
+    "field": "General Tech",
     "application_link": "https://www.citadel.com/careers/programs-and-events/",
     "status": "Unknown",
     "description": "The Launch Internship is an eleven-week paid internship program for students aspiring to be engineers and seeking an opportunity learn about the finance industry. As a Launch Intern, you will join us in a premier destination of learning and mentorship.",
@@ -207,7 +192,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.citadel.com/careers/programs-and-events/",
-    "scraped_at": "2026-12-07T21:09:59+00:00"
+    "scraped_at": "2026-12-15T04:14:32+00:00"
   },
   {
     "company_name": "Citadel",
@@ -222,7 +207,22 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/",
-    "scraped_at": "2026-12-07T21:09:58+00:00"
+    "scraped_at": "2026-12-15T04:14:34+00:00"
+  },
+  {
+    "company_name": "Coaction Specialty Insurance",
+    "program_name": "Summer Externship Program 2027 (Current college sophomores on track to graduate May 2029; 3.0+ GPA; two-day onsite introduction to property & casualty insurance, June 15–16, 2027 — underwriting, claims, finance, actuarial and technology; pay not stated; must attend onsite in Morristown)",
+    "target_audience": "Undergraduate",
+    "target_year": "Sophomore/Junior",
+    "field": "General Tech",
+    "application_link": "https://coaction.wd1.myworkdayjobs.com/Coaction/job/Morristown-NJ/Summer-Externship-Program--Sophomores-Rising-Juniors-_JR101013",
+    "status": "Open",
+    "description": "Externship Morristown, NJ (in-person) Deadline: No deadline published (live application).",
+    "term": "",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://coaction.wd1.myworkdayjobs.com/Coaction/job/Morristown-NJ/Summer-Externship-Program--Sophomores-Rising-Juniors-_JR101013",
+    "scraped_at": "2026-12-15T04:14:56+00:00"
   },
   {
     "company_name": "D. E. Shaw",
@@ -237,7 +237,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://campus.deshaw.com/",
-    "scraped_at": "2026-12-07T21:09:56+00:00"
+    "scraped_at": "2026-12-15T04:14:33+00:00"
   },
   {
     "company_name": "Danaher",
@@ -252,37 +252,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://jobs.danaher.com/global/en/c/intern-jobs",
-    "scraped_at": "2026-12-07T21:26:43+00:00"
-  },
-  {
-    "company_name": "Dominion Energy",
-    "program_name": "Intern - Engineer (Surry Power Station)",
-    "target_audience": "All",
-    "target_year": "All",
-    "field": "Software Engineering",
-    "application_link": "https://careers.dominionenergy.com/talentcommunity/apply/1454886700/?locale=en_US",
-    "status": "Open",
-    "description": "Dominion Energy is committed to providing reliable, affordable, and increasingly clean energy that powers our customers every day. If you want to work for a purpose-driven company that values safety and collaboration, we’re looking for you.",
-    "term": "",
-    "location": "",
-    "source": "crawl",
-    "source_url": "https://careers.dominionenergy.com/job/SURRY-Intern-Engineer-%28Surry-Power-Station%29-VA-23883/1454886700/",
-    "scraped_at": "2026-12-07T21:26:31+00:00"
-  },
-  {
-    "company_name": "Dominion Energy",
-    "program_name": "Intern-Nuclear Engineering - Maintenance Support Group Millstone",
-    "target_audience": "All",
-    "target_year": "All",
-    "field": "Software Engineering",
-    "application_link": "https://careers.dominionenergy.com/talentcommunity/apply/1454317100/?locale=en_US",
-    "status": "Open",
-    "description": "Dominion Energy is committed to providing reliable, affordable, and increasingly clean energy that powers our customers every day. If you want to work for a purpose-driven company that values safety and collaboration, we’re looking for you.",
-    "term": "Summer 2027",
-    "location": "",
-    "source": "crawl",
-    "source_url": "https://careers.dominionenergy.com/job/WATERFORD-Intern-Nuclear-Engineering-Maintenance-Support-Group-Millstone-CT-06385/1454317100/",
-    "scraped_at": "2026-12-07T21:26:31+00:00"
+    "scraped_at": "2026-12-15T04:34:31+00:00"
   },
   {
     "company_name": "Dominion Energy",
@@ -297,13 +267,13 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://careers.dominionenergy.com/job/SURRY-Nuclear-Intern-Engineering-Coordination-Mechanical-Engineer-Surry-VA-23883/1455158400/",
-    "scraped_at": "2026-12-07T21:26:30+00:00"
+    "scraped_at": "2026-12-15T04:34:20+00:00"
   },
   {
     "company_name": "Dropbox",
     "program_name": "Dropbox Launch",
     "target_audience": "All",
-    "target_year": "Senior",
+    "target_year": "All",
     "field": "Data Science/AI",
     "application_link": "https://www.dropbox.jobs/",
     "status": "Unknown",
@@ -312,7 +282,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.dropbox.jobs/en/",
-    "scraped_at": "2026-12-07T21:09:59+00:00"
+    "scraped_at": "2026-12-15T04:14:38+00:00"
   },
   {
     "company_name": "Duolingo",
@@ -327,7 +297,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://careers.duolingo.com/",
-    "scraped_at": "2026-12-07T21:09:58+00:00"
+    "scraped_at": "2026-12-15T04:14:36+00:00"
   },
   {
     "company_name": "Electronic Arts",
@@ -342,22 +312,22 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.ea.com/careers/early-careers",
-    "scraped_at": "2026-12-07T21:09:57+00:00"
+    "scraped_at": "2026-12-15T04:14:32+00:00"
   },
   {
     "company_name": "Entergy",
-    "program_name": "Student, Intern Engineering Spring 2027",
+    "program_name": "Student Intern, Project Delivery, Summer 2027",
     "target_audience": "All",
     "target_year": "All",
     "field": "Software Engineering",
-    "application_link": "https://jobs.entergy.com/talentcommunity/apply/1426675500/?locale=en_US",
+    "application_link": "https://jobs.entergy.com/talentcommunity/apply/1458527700/?locale=en_US",
     "status": "Open",
-    "description": "Apply now » Date: Nov 29, 2026 Location: New Orleans, Louisiana, United States Company: Entergy Job Title: Student, Intern Engineering Spring 2027 PS Job Title: Student, Intern Work Place Flexibility: Onsite Legal Entity: Entergy Services, LLC Posting End Date: Work Place Flexibility: Onsite…",
-    "term": "Spring 2027",
+    "description": "Apply now » Date: Dec 14, 2026 Location: New Orleans, Louisiana, United States Company: Entergy Work Place Flexibility: Onsite Legal Entity: Entergy Services, LLC Job Title: Student, Intern-Relay Settings Design Engineering (Summer 2027) Posting End Date: Work Place Flexibility: Onsite “Please…",
+    "term": "Summer 2027",
     "location": "",
     "source": "crawl",
-    "source_url": "https://jobs.entergy.com/job/New-Orleans-Student%2C-Intern-Engineering-Spring-2027-Loui/1426675500/",
-    "scraped_at": "2026-12-07T21:29:55+00:00"
+    "source_url": "https://jobs.entergy.com/job/New-Orleans-Student-Intern%2C-Project-Delivery%2C-Summer-2027-Loui/1458527700/",
+    "scraped_at": "2026-12-15T04:38:27+00:00"
   },
   {
     "company_name": "Expedia Group",
@@ -372,7 +342,7 @@
     "location": "Washington - Seattle Campus",
     "source": "workday",
     "source_url": "https://expedia.wd108.myworkdayjobs.com/private",
-    "scraped_at": "2026-12-07T22:07:55+00:00"
+    "scraped_at": "2026-12-15T05:22:53+00:00"
   },
   {
     "company_name": "EY",
@@ -387,7 +357,7 @@
     "location": "",
     "source": "manual",
     "source_url": "https://www.ey.com/en_us/careers/internships-student-programs",
-    "scraped_at": "2026-12-07T21:09:53+00:00"
+    "scraped_at": "2026-12-15T04:14:29+00:00"
   },
   {
     "company_name": "Fairlife",
@@ -402,7 +372,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://fairlife.com/students-and-graduates/",
-    "scraped_at": "2026-12-07T21:29:24+00:00"
+    "scraped_at": "2026-12-15T04:37:35+00:00"
   },
   {
     "company_name": "Five Rings",
@@ -412,12 +382,12 @@
     "field": "Software Engineering",
     "application_link": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008",
     "status": "Open",
-    "description": "5-day software development workshop; $2,000 stipend, travel, housing and meals (Current sophomores (students in their second year of university)) New York, NY (in-person) Deadline: No deadline published; application form currently open.",
+    "description": "5-day software development workshop, August 9–13, 2027; $2,000 stipend, travel, housing and meals (Current sophomores (students in their second year of university)) New York, NY (in-person) Deadline: No deadline published; application form currently open.",
     "term": "",
     "location": "",
     "source": "curated",
     "source_url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008",
-    "scraped_at": "2026-12-07T21:09:57+00:00"
+    "scraped_at": "2026-12-15T04:14:33+00:00"
   },
   {
     "company_name": "Flowserve",
@@ -432,7 +402,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://careers.flowserve.com/career-programs/usa-mba-program/",
-    "scraped_at": "2026-12-07T21:30:52+00:00"
+    "scraped_at": "2026-12-15T04:39:25+00:00"
   },
   {
     "company_name": "Gateway Engineers",
@@ -447,7 +417,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://gatewayengineers.clearcompany.com/careers/jobs/ac9638ca-0d43-721a-f46f-3d100b943feb/apply?source=CJB-0",
-    "scraped_at": "2026-12-07T21:09:55+00:00"
+    "scraped_at": "2026-12-15T04:14:31+00:00"
   },
   {
     "company_name": "GE Appliances",
@@ -462,22 +432,22 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://careers.geappliances.com/pages/student-opportunities",
-    "scraped_at": "2026-12-07T21:32:10+00:00"
+    "scraped_at": "2026-12-15T04:40:40+00:00"
   },
   {
     "company_name": "GE Vernova",
-    "program_name": "Power Conversion and Storage Engineering Intern - Summer 2027-1",
+    "program_name": "Engineering Intern - Power Conversion and Storage Summer 2027",
     "target_audience": "All",
     "target_year": "All",
     "field": "Software Engineering",
-    "application_link": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Findlay-Township/Power-Conversion-and-Storage-Engineering-Intern---Summer-2027-1_R5061100/apply",
+    "application_link": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Findlay-Township/Engineering-Intern---Power-Conversion-and-Storage-Summer-2027_R5061655-2/apply",
     "status": "Unknown",
-    "description": "Leadership and Pipeline Programs_Eng/Tech; OTHSAL Type: Intern Location(s): Findlay Township PA US 1 Date Posted: Salary: Job Posting Start Date: 2026-12-07 Job Posting End Date: 2026-12-21 Job ID: R5061100 Share this job: Conversational apply Standard Apply Job Description",
+    "description": "Leadership and Pipeline Programs_Business Leadership Prog; OTHSAL Type: Intern Location(s): Findlay Township PA US 1 Date Posted: Salary: Job Posting Start Date: 2026-12-11 Job Posting End Date: 2026-12-21 Job ID: R5061655 Share this job: Conversational apply Standard Apply Job Description",
     "term": "Summer 2027",
     "location": "",
     "source": "crawl",
-    "source_url": "https://careers.gevernova.com/power-conversion-and-storage-engineering-intern-summer-2027-1/job/R5061100",
-    "scraped_at": "2026-12-07T21:32:11+00:00"
+    "source_url": "https://careers.gevernova.com/engineering-intern-power-conversion-and-storage-summer-2027/job/R5061655",
+    "scraped_at": "2026-12-15T04:40:46+00:00"
   },
   {
     "company_name": "Geotab",
@@ -492,7 +462,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://careers.geotab.com/programs-scholarships/",
-    "scraped_at": "2026-12-07T21:32:55+00:00"
+    "scraped_at": "2026-12-15T04:41:44+00:00"
   },
   {
     "company_name": "Google",
@@ -507,22 +477,142 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.google.com/about/careers/applications/",
-    "scraped_at": "2026-12-07T21:10:01+00:00"
+    "scraped_at": "2026-12-15T04:14:40+00:00"
+  },
+  {
+    "company_name": "GSA Capital",
+    "program_name": "General Trading & Technology Insight Programme 2027 (First-Year Undergraduate or Postgraduate STEM Students at Any University Worldwide; Second-Years Considered in Some Cases; Travel + Accommodation Covered; Rolling Review)",
+    "target_audience": "Undergraduate",
+    "target_year": "All",
+    "field": "Software Engineering",
+    "application_link": "https://job-boards.greenhouse.io/gsacapital/jobs/8870173002",
+    "status": "Rolling",
+    "description": "Quant trading insight days: hands-on challenges, one-on-one mentorship from trading and technology teams, and career advice. Visa expenses considered case by case.",
+    "term": "Spring 2027",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://job-boards.greenhouse.io/gsacapital/jobs/8870173002",
+    "scraped_at": "2026-12-15T04:14:34+00:00"
+  },
+  {
+    "company_name": "HNTB",
+    "program_name": "Civil Engineering Micro-Internship — Summer 2027 (8 Weeks; Built for Freshman and Sophomore Engineering Students; Civil/Mechanical/Structural/Construction Engineering or Construction Management Preferred; In Person 5 Days/Week; No Relocation or Housing; No Visa Sponsorship)",
+    "target_audience": "Undergraduate",
+    "target_year": "Freshman/Sophomore",
+    "field": "Software Engineering",
+    "application_link": "https://hntb.wd5.myworkdayjobs.com/HNTB_University_Careers/job/Dallas-TX/Civil-Engineering-Micro-Internship--Summer-2027-_R-31595",
+    "status": "Open",
+    "description": "Dallas, TX / Plano, TX (in-person) Deadline: No deadline published (live application).",
+    "term": "Summer 2027",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://hntb.wd5.myworkdayjobs.com/HNTB_University_Careers/job/Dallas-TX/Civil-Engineering-Micro-Internship--Summer-2027-_R-31595",
+    "scraped_at": "2026-12-15T04:14:48+00:00"
+  },
+  {
+    "company_name": "Home Depot",
+    "program_name": "Company Innovation: TIME’s Best Companies for Future Leaders 2027",
+    "target_audience": "All",
+    "target_year": "All",
+    "field": "Product",
+    "application_link": "https://time.com/article/2026/11/19/best-companies-for-future-leaders-2027/",
+    "status": "Unknown",
+    "description": "Home Depot Named One of TIME’s Best Companies for Future Leaders for 2027 We’re excited to share that Home Depot has been named one of TIME’s America’s Best Companies for Future Leaders for 2027! As a Multi-Year Champion, we’re proud to be recognized for our commitment to helping our associates…",
+    "term": "",
+    "location": "",
+    "source": "crawl",
+    "source_url": "https://careers.homedepot.com/2026/12/11/times-best-companies-for-future-leaders-2027/",
+    "scraped_at": "2026-12-15T04:16:40+00:00"
+  },
+  {
+    "company_name": "Howard University",
+    "program_name": "Humanities & Social Sciences Scholars Program (H3SP) — Cohort 5, Fall 2027 Entering Class (Separate scholarship application for high-school class of 2027 applicants to Howard (Common App also required); HS GPA 3.30+; must be committed to a PhD in a humanities or social-science discipline; documented community service; U.S. citizen or permanent resident; FAFSA and transcript required; SAT/ACT optional; cannot also apply to Karsh STEM Scholars; package: scaled tuition scholarship, mandatory fees, room and board, books, a 6-week mandatory summer bridge, a 2-week experience abroad and required summer research internships)",
+    "target_audience": "All",
+    "target_year": "Freshman",
+    "field": "Product",
+    "application_link": "https://h3sp.submittable.com/submit",
+    "status": "Open",
+    "description": "Scholars Program (Incoming Freshmen) Washington, DC Deadline: January 31, 2027 (11:59 PM EST).",
+    "term": "Fall 2027",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://h3sp.submittable.com/submit",
+    "scraped_at": "2026-12-15T04:14:36+00:00"
+  },
+  {
+    "company_name": "HSBC UK",
+    "program_name": "Sheffield Tech Insight Programme (2027)",
+    "target_audience": "All",
+    "target_year": "Senior",
+    "field": "Software Engineering",
+    "application_link": "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Sheffield-Tech-Insight-Programme-S1-4NB/1376923057/",
+    "status": "Open",
+    "description": "Two-day in-person engineering/technology insight programme at HSBC's Sheffield Tech Centre, April 5–6, 2027: interactive learning sessions, skills workshops, graduate and senior-colleague sessions and pathways into Sheffield internships/graduate roles (Year 1 of a three-year or Year 2 of a…",
+    "term": "",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Sheffield-Tech-Insight-Programme-S1-4NB/1376923057/",
+    "scraped_at": "2026-12-15T04:14:32+00:00"
+  },
+  {
+    "company_name": "Hudson River Trading",
+    "program_name": "Explore HRT 2027 (Full-Time Students in Their First 1–2 Years of University; Maths, CS, Statistics, Physics or Related; High Proficiency in C++ or Python; Travel and Hotel Provided; Singapore Mar 17–19, London Mar 30–Apr 1, Mumbai Apr 4–6, NYC Apr 12–14, 2027; Possible Fast-Track to Future Internships)",
+    "target_audience": "All",
+    "target_year": "Senior",
+    "field": "Software Engineering",
+    "application_link": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676",
+    "status": "Open",
+    "description": "Insight Programme London, UK / New York, NY / Singapore / Mumbai, India (in-person) Deadline: No deadline published (live application).",
+    "term": "",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://www.hudsonrivertrading.com/hrt-job/explore-hrt/?gh_src=",
+    "scraped_at": "2026-12-15T04:14:58+00:00"
   },
   {
     "company_name": "Hudson River Trading",
     "program_name": "HRT Women in Trading Technology Internship - Jan",
-    "target_audience": "All",
-    "target_year": "Freshman/Sophomore/Senior",
-    "field": "Software Engineering",
+    "target_audience": "Undergraduate",
+    "target_year": "Freshman/Sophomore",
+    "field": "General Tech",
     "application_link": "https://www.hudsonrivertrading.com/student-opportunities/",
     "status": "Unknown",
     "description": "An informative 4 week exploration into automated trading. The goal of this program is to give Freshmen and Sophomores who don’t currently have exposure into our industry and insight into who we are and what we do.",
-    "term": "Summer 2027",
+    "term": "",
     "location": "",
     "source": "curated",
     "source_url": "https://www.hudsonrivertrading.com/student-opportunities/",
-    "scraped_at": "2026-12-07T21:10:02+00:00"
+    "scraped_at": "2026-12-15T04:14:33+00:00"
+  },
+  {
+    "company_name": "IMC Trading",
+    "program_name": "2027 Launchpad — Quant Trading Program, Chicago (Second-year undergraduates in penultimate year during Summer 2028, i.e. graduating September 2028–July 2029; quantitative major such as math, physics, CS or economics; U.S. work eligibility required; two-day in-person program, March 18–19, 2027; travel and accommodation provided; accelerated process for Summer 2028 Quant Trading Internship; rolling review)",
+    "target_audience": "Undergraduate",
+    "target_year": "Junior",
+    "field": "Software Engineering",
+    "application_link": "https://job-boards.eu.greenhouse.io/imc/jobs/5040483101",
+    "status": "Open",
+    "description": "Discovery Program Chicago, IL (in-person) Deadline: No deadline published (live application).",
+    "term": "Summer 2028",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://job-boards.eu.greenhouse.io/imc/jobs/5040483101",
+    "scraped_at": "2026-12-15T04:14:33+00:00"
+  },
+  {
+    "company_name": "IMC Trading",
+    "program_name": "2027 Launchpad — Software Engineer Program, Chicago (Second-year undergraduates in penultimate year during Summer 2028, i.e. graduating September 2028–July 2029; CS, engineering or related major; U.S. work eligibility required, no immigration sponsorship; in-person program, March 31–April 1, 2027 per IMC program page (application form says March 31–April 2); travel and accommodation provided; accelerated interview process for Summer 2028 SWE Internship; rolling review)",
+    "target_audience": "Undergraduate",
+    "target_year": "Junior",
+    "field": "Software Engineering",
+    "application_link": "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
+    "status": "Open",
+    "description": "Discovery Program Chicago, IL (in-person) Deadline: No deadline published (live application).",
+    "term": "Summer 2028",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
+    "scraped_at": "2026-12-15T04:14:33+00:00"
   },
   {
     "company_name": "IMC Trading",
@@ -537,7 +627,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.imc.com/us/careers/students-graduates",
-    "scraped_at": "2026-12-07T21:11:27+00:00"
+    "scraped_at": "2026-12-15T04:16:31+00:00"
   },
   {
     "company_name": "Ivy Tech Community College",
@@ -552,7 +642,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.ivytech.edu/programs/signature-opportunities-for-students/transfer-options/",
-    "scraped_at": "2026-12-07T21:37:23+00:00"
+    "scraped_at": "2026-12-15T04:47:12+00:00"
   },
   {
     "company_name": "Ivy Tech Community College",
@@ -567,7 +657,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.ivytech.edu/programs/signature-opportunities-for-students/high-school-programs/",
-    "scraped_at": "2026-12-07T21:37:26+00:00"
+    "scraped_at": "2026-12-15T04:47:19+00:00"
   },
   {
     "company_name": "Ivy Tech Community College",
@@ -582,37 +672,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.ivytech.edu/careers/explore-career-areas/",
-    "scraped_at": "2026-12-07T21:37:17+00:00"
-  },
-  {
-    "company_name": "Jane Street",
-    "program_name": "FOCUS — London (2027)",
-    "target_audience": "Undergraduate",
-    "target_year": "Freshman",
-    "field": "General Tech",
-    "application_link": "https://www.janestreet.com/apply-focus-ldn/",
-    "status": "Unknown",
-    "description": "Trading + SWE Exploration; Travel, Housing + Daily Stipend Covered (First-Year University Students Facing Barriers to Advanced STEM Education; Apply to Nearest Office) London, UK Deadline: November 8, 2026 (11:59 PM GMT).",
-    "term": "",
-    "location": "",
-    "source": "curated",
-    "source_url": "https://www.janestreet.com/apply-focus-ldn/",
-    "scraped_at": "2026-12-07T21:09:55+00:00"
-  },
-  {
-    "company_name": "Jane Street",
-    "program_name": "FOCUS — New York (2027)",
-    "target_audience": "Undergraduate",
-    "target_year": "Freshman",
-    "field": "General Tech",
-    "application_link": "https://www.janestreet.com/apply-focus-nyc/",
-    "status": "Unknown",
-    "description": "Trading + SWE Exploration; Travel, Housing + Daily Stipend Covered (First-Year University Students Facing Barriers to Advanced STEM Education; Apply to Nearest Office) New York, NY Deadline: November 15, 2026 (11:59 PM EST).",
-    "term": "",
-    "location": "",
-    "source": "curated",
-    "source_url": "https://www.janestreet.com/apply-focus-nyc/",
-    "scraped_at": "2026-12-07T21:09:56+00:00"
+    "scraped_at": "2026-12-15T04:47:03+00:00"
   },
   {
     "company_name": "Jane Street",
@@ -627,7 +687,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.janestreet.com/apply-fttp-ldn/",
-    "scraped_at": "2026-12-07T21:09:56+00:00"
+    "scraped_at": "2026-12-15T04:14:30+00:00"
   },
   {
     "company_name": "Jane Street",
@@ -642,7 +702,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.janestreet.com/apply-fttp-nyc/",
-    "scraped_at": "2026-12-07T21:09:57+00:00"
+    "scraped_at": "2026-12-15T04:14:30+00:00"
   },
   {
     "company_name": "Jane Street",
@@ -657,7 +717,7 @@
     "location": "",
     "source": "manual",
     "source_url": "https://www.janestreet.com/join-jane-street/programs-and-events/bridge/",
-    "scraped_at": "2026-12-07T21:09:53+00:00"
+    "scraped_at": "2026-12-15T04:14:29+00:00"
   },
   {
     "company_name": "Jane Street",
@@ -672,7 +732,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.janestreet.com/join-jane-street/programs-and-events/insight/",
-    "scraped_at": "2026-12-07T21:09:55+00:00"
+    "scraped_at": "2026-12-15T04:14:31+00:00"
   },
   {
     "company_name": "Jane Street",
@@ -687,7 +747,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
-    "scraped_at": "2026-12-07T21:09:55+00:00"
+    "scraped_at": "2026-12-15T04:14:31+00:00"
   },
   {
     "company_name": "Jane Street",
@@ -702,22 +762,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
-    "scraped_at": "2026-12-07T21:09:55+00:00"
-  },
-  {
-    "company_name": "Johns Hopkins University — Life Design Lab",
-    "program_name": "BioTech Engineering Internship Academy (Spring 2027)",
-    "target_audience": "Undergraduate",
-    "target_year": "Freshman/Sophomore",
-    "field": "Software Engineering",
-    "application_link": "https://jh.qualtrics.com/jfe/form/SV_ey6RVne03xbh3Zc",
-    "status": "Unknown",
-    "description": "Internship preparation academy (Johns Hopkins First- & Second-Years; Biomedical Engineering / Biotech; Spring 2027; Coaching, Mentorship & Employer Access; Internship Not Guaranteed); Eligibility: Johns Hopkins first- and second-year students; BioTech Engineering academy built for…",
-    "term": "Spring 2027",
-    "location": "",
-    "source": "curated",
-    "source_url": "https://jh.qualtrics.com/jfe/form/SV_ey6RVne03xbh3Zc",
-    "scraped_at": "2026-12-07T21:10:06+00:00"
+    "scraped_at": "2026-12-15T04:14:31+00:00"
   },
   {
     "company_name": "Joinus",
@@ -732,7 +777,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://joinus.barclays/americas/diversity-programs-career/technology-inside-track-series-diversity-program/",
-    "scraped_at": "2026-12-07T21:11:16+00:00"
+    "scraped_at": "2026-12-15T04:16:05+00:00"
   },
   {
     "company_name": "JP Morgan Chase",
@@ -747,7 +792,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/jpmcfellowship",
-    "scraped_at": "2026-12-07T21:09:54+00:00"
+    "scraped_at": "2026-12-15T04:14:31+00:00"
   },
   {
     "company_name": "Liberty Mutual",
@@ -762,7 +807,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://jobs.libertymutualgroup.com/careers/early-talent/discovery-programs/",
-    "scraped_at": "2026-12-07T21:12:28+00:00"
+    "scraped_at": "2026-12-15T04:17:45+00:00"
   },
   {
     "company_name": "Liberty Mutual",
@@ -777,7 +822,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://jobs.libertymutualgroup.com/careers/early-talent/discovery-programs/",
-    "scraped_at": "2026-12-07T21:12:28+00:00"
+    "scraped_at": "2026-12-15T04:17:45+00:00"
   },
   {
     "company_name": "Liberty Mutual",
@@ -792,7 +837,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://jobs.libertymutualgroup.com/careers/early-talent/internships-coops-apprenticeships/",
-    "scraped_at": "2026-12-07T21:12:28+00:00"
+    "scraped_at": "2026-12-15T04:17:44+00:00"
   },
   {
     "company_name": "LinkedIn",
@@ -807,7 +852,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://careers.linkedin.com/pathways-programs/internships/Technical/first-play",
-    "scraped_at": "2026-12-07T21:09:53+00:00"
+    "scraped_at": "2026-12-15T04:14:29+00:00"
   },
   {
     "company_name": "McGill University",
@@ -822,22 +867,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.mcgill.ca/undergraduate-admissions/why-mcgill/discover-montreal",
-    "scraped_at": "2026-12-07T21:42:06+00:00"
-  },
-  {
-    "company_name": "Medtronic",
-    "program_name": "Women in Science and Engineering (WISE) Internship Program",
-    "target_audience": "Undergraduate",
-    "target_year": "Freshman/Sophomore",
-    "field": "Software Engineering",
-    "application_link": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/wise-internships.pdf",
-    "status": "Unknown",
-    "description": "An internship experience targeting rising college freshman and sophomores who are interested or currently pursuing studies in science and engineering. Spend your summer learning about medtech through hands-on experiences, supporting impactful projects and learning from others.",
-    "term": "",
-    "location": "",
-    "source": "crawl",
-    "source_url": "https://www.medtronic.com/en-us/our-company/careers/early-careers.html",
-    "scraped_at": "2026-12-07T21:44:10+00:00"
+    "scraped_at": "2026-12-15T04:52:56+00:00"
   },
   {
     "company_name": "Microsoft",
@@ -852,7 +882,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://careers.microsoft.com/v2/global/en/students",
-    "scraped_at": "2026-12-07T21:12:37+00:00"
+    "scraped_at": "2026-12-15T04:17:50+00:00"
   },
   {
     "company_name": "Microsoft",
@@ -867,7 +897,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://careers.microsoft.com/v2/global/en/students",
-    "scraped_at": "2026-12-07T21:12:37+00:00"
+    "scraped_at": "2026-12-15T04:17:50+00:00"
   },
   {
     "company_name": "Microsoft",
@@ -882,7 +912,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://careers.microsoft.com/v2/global/en/exploremicrosoft",
-    "scraped_at": "2026-12-07T21:09:57+00:00"
+    "scraped_at": "2026-12-15T04:14:34+00:00"
   },
   {
     "company_name": "MLT (Management Leadership for Tomorrow)",
@@ -897,7 +927,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://mlt.smapply.org/prog/careerprep2029_application/",
-    "scraped_at": "2026-12-07T21:09:57+00:00"
+    "scraped_at": "2026-12-15T04:14:32+00:00"
   },
   {
     "company_name": "Morgan Stanley",
@@ -912,7 +942,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/9425-2020-Spring-Technology-Early-Insights-Day/en-GB",
-    "scraped_at": "2026-12-07T21:09:56+00:00"
+    "scraped_at": "2026-12-15T04:14:31+00:00"
   },
   {
     "company_name": "Northrop Grumman",
@@ -927,7 +957,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.northropgrumman.com/life-at-northrop-grumman/a-pathway-into-an-engineering-career",
-    "scraped_at": "2026-12-07T21:13:22+00:00"
+    "scraped_at": "2026-12-15T04:18:19+00:00"
   },
   {
     "company_name": "NRG Energy",
@@ -935,14 +965,14 @@
     "target_audience": "Undergraduate",
     "target_year": "All",
     "field": "Software Engineering",
-    "application_link": "https://careers.nrgenergy.com/talentcommunity/apply/1456535500/?locale=en_US",
+    "application_link": "https://careers.nrgenergy.com/talentcommunity/apply/1457556600/?locale=en_US",
     "status": "Unknown",
     "description": "NRG Interns need to be able to demonstrate the following behaviors: Build and maintain effective working relationships; Communicate/collaborate effectively Have a positive impact through self-awareness and social skills Deliver excellent customer service Take initiative and set high standards for…",
     "term": "",
     "location": "",
     "source": "crawl",
-    "source_url": "https://careers.nrgenergy.com/nrg/job/Princeton-Gas-Operations-Intern-NJ-08540/1456535500/",
-    "scraped_at": "2026-12-07T21:45:28+00:00"
+    "source_url": "https://careers.nrgenergy.com/nrg/job/Houston-Credit-&-Collateral-Intern-TX-77010/1457556600/",
+    "scraped_at": "2026-12-15T04:56:33+00:00"
   },
   {
     "company_name": "Nucor",
@@ -957,37 +987,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://jobs.nucor.com/job/Memphis-NSMEM-Level-2-Automation-&-Controls-Engineering-Intern-Summer-2027-TN-38109/1455294400/",
-    "scraped_at": "2026-12-07T21:46:54+00:00"
-  },
-  {
-    "company_name": "NVIDIA",
-    "program_name": "Ignite — Hardware Engineering, Summer 2027 (First-/Second-Year; Classes 2030/2029; U.S. Four-Year University; EE/CE/CS/Math; Basic Hardware/Programming Coursework; Paid, 12 Weeks)",
-    "target_audience": "Undergraduate",
-    "target_year": "Freshman/Sophomore",
-    "field": "General Tech",
-    "application_link": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Ignite-Internships--Hardware-Engineering_JR2027047",
-    "status": "Unknown",
-    "description": "Santa Clara, CA (on-site) Deadline: October 18, 2026.",
-    "term": "Summer 2027",
-    "location": "",
-    "source": "curated",
-    "source_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Ignite-Internships--Hardware-Engineering_JR2027047",
-    "scraped_at": "2026-12-07T21:10:04+00:00"
-  },
-  {
-    "company_name": "NVIDIA",
-    "program_name": "Ignite — Software Engineering, Summer 2027 (First-/Second-Year; Classes 2030/2029; U.S. Four-Year University; CS/CE/EE/Math; Basic Programming Coursework; Paid, 12 Weeks)",
-    "target_audience": "Undergraduate",
-    "target_year": "Freshman/Sophomore",
-    "field": "Software Engineering",
-    "application_link": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/NVIDIA-2027-Ignite-Internships--Software-Engineering_JR2026958",
-    "status": "Unknown",
-    "description": "Santa Clara, CA (on-site) Deadline: October 18, 2026.",
-    "term": "Summer 2027",
-    "location": "",
-    "source": "curated",
-    "source_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/NVIDIA-2027-Ignite-Internships--Software-Engineering_JR2026958",
-    "scraped_at": "2026-12-07T21:10:04+00:00"
+    "scraped_at": "2026-12-15T04:58:27+00:00"
   },
   {
     "company_name": "NVIDIA",
@@ -1002,7 +1002,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
-    "scraped_at": "2026-12-07T21:09:54+00:00"
+    "scraped_at": "2026-12-15T04:14:30+00:00"
   },
   {
     "company_name": "Olsson",
@@ -1017,7 +1017,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.olsson.com/projects/internship-story-from-the-classroom-to-alaska",
-    "scraped_at": "2026-12-07T21:45:47+00:00"
+    "scraped_at": "2026-12-15T04:57:04+00:00"
   },
   {
     "company_name": "Oracle",
@@ -1032,7 +1032,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.oracle.com/careers/students-grads/internships/",
-    "scraped_at": "2026-12-07T21:09:54+00:00"
+    "scraped_at": "2026-12-15T04:14:31+00:00"
   },
   {
     "company_name": "Palantir",
@@ -1047,7 +1047,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.palantir.com/careers/students/launch/",
-    "scraped_at": "2026-12-07T21:10:02+00:00"
+    "scraped_at": "2026-12-15T04:14:41+00:00"
   },
   {
     "company_name": "Palantir",
@@ -1062,7 +1062,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.palantir.com/careers/students-and-early-talent",
-    "scraped_at": "2026-12-07T21:09:58+00:00"
+    "scraped_at": "2026-12-15T04:14:37+00:00"
   },
   {
     "company_name": "Pearson",
@@ -1077,22 +1077,52 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.pearson.com/en-us/higher-education/students/student-programs/pearson-campus-ambassador.html",
-    "scraped_at": "2026-12-07T21:47:36+00:00"
+    "scraped_at": "2026-12-15T04:59:19+00:00"
   },
   {
-    "company_name": "Point72",
-    "program_name": "Academy Spring Insight Programme — UK (2027)",
+    "company_name": "Prairie View A&M University",
+    "program_name": "Restricted Freshman/Sophomore & Incoming-Freshman Scholarships — 2027–2028 (Named PVAMU awards for first- and second-year students only: Lacy & Carolyn Fryer for freshmen/sophomores in Agriculture or Education, need-based, SAT 800/ACT 18; Dr. Clarence Talley Sr. for freshmen/sophomores in Digital Media, GPA 2.8+, campus art organization member; Curology Nursing for freshman Nursing majors with an interest in dermatology; Sam I. Smith for freshmen in Construction Science or Architecture; Joseph A. Scott Jr. for freshman/sophomore Business majors from San Antonio, GPA 2.8+; Math Scholarship Fund for freshman/sophomore Math majors, GPA 3.0+; Chevron Computer Science for freshman/sophomore CS majors, GPA 3.0+; amounts vary; one PVAMU General Application plus supplements; PVAMU login required. ALSO: Admitted incoming PVAMU freshmen only: PVAMU Founders Endowed for Texas high-school graduates in the top quartile, any major, with proof of rank; THECB Engineering for incoming Engineering freshmen, GPA 3.0+; Johnson Space Center Alumni Chapter for Houston-metro (Brazoria/Chambers/Fort Bend/Galveston/Harris/Montgomery) graduates with HS GPA 2.5+, a donor letter and two recommendations, STEM preferred; Letha Mae Alexander for Lubbock ISD graduates, need-based; Minnie Alma Jones Blocker for Houston Yates High School graduates, HS GPA 2.8+; amounts vary; PVAMU admission and login required)",
     "target_audience": "Undergraduate",
-    "target_year": "Senior",
+    "target_year": "Freshman/Sophomore/Junior/Senior",
     "field": "Software Engineering",
-    "application_link": "https://job-boards.greenhouse.io/point72/jobs/8845395002?gh_jid=8845395002",
-    "status": "Unknown",
-    "description": "Investing insight programme (First-Year 3-Year-Degree / Second-Year 4-Year-Degree Students; UK/EU Universities; Graduation 2029; Age 18+; 5 Days in London Early Apr 2027; Eligible Travel/Lodging Covered); Eligibility: First year of a 3-year degree or second year of a 4-year degree at accredited…",
-    "term": "Summer 2027",
+    "application_link": "https://pvamu.academicworks.com/",
+    "status": "Open",
+    "description": "Scholarships (shared General Application) Prairie View, TX (PVAMU students only) Deadline: April 1, 2027 (time not published).",
+    "term": "Fall 2027",
     "location": "",
     "source": "curated",
-    "source_url": "https://careers.point72.com/",
-    "scraped_at": "2026-12-07T21:10:09+00:00"
+    "source_url": "https://pvamu.academicworks.com/",
+    "scraped_at": "2026-12-15T04:14:36+00:00"
+  },
+  {
+    "company_name": "Prairie View A&M University / AVEVA",
+    "program_name": "AVEVA Undergraduate Scholarship — 2027–2028 PVAMU Award (Rising sophomores only; Engineering, Computer Science or Business majors; GPA 2.75+; full-time; essay on leadership and accomplishments; $14,000 award; recipients must complete AVEVA's six-week summer induction/orientation and internship, but the listing still says \"Summer 24\", so confirm 2027 dates; PVAMU login required)",
+    "target_audience": "Undergraduate",
+    "target_year": "Sophomore",
+    "field": "Software Engineering",
+    "application_link": "https://pvamu.academicworks.com/opportunities/18454",
+    "status": "Open",
+    "description": "Scholarship + Summer Internship Prairie View, TX (PVAMU students only) Deadline: April 1, 2027 (time not published).",
+    "term": "",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://pvamu.academicworks.com/opportunities/18454",
+    "scraped_at": "2026-12-15T04:15:01+00:00"
+  },
+  {
+    "company_name": "Prairie View A&M University / Dow",
+    "program_name": "Dow Undergraduate Research Fellows — 2027–2028 Cohort (Rising sophomores only; five fellows a year across Chemistry, Biology, Physics, Math, Engineering and Agriculture; two-semester research training, mentoring, graduate-school preparation and professional development; award amount varies; PVAMU login required)",
+    "target_audience": "Undergraduate",
+    "target_year": "Sophomore",
+    "field": "Software Engineering",
+    "application_link": "https://pvamu.academicworks.com/opportunities/18428",
+    "status": "Open",
+    "description": "Research Fellowship + Scholarship Prairie View, TX (PVAMU students only) Deadline: April 1, 2027 (time not published).",
+    "term": "",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://pvamu.academicworks.com/opportunities/18428",
+    "scraped_at": "2026-12-15T04:15:01+00:00"
   },
   {
     "company_name": "Procter & Gamble",
@@ -1107,7 +1137,37 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.pgcareers.com/global/en",
-    "scraped_at": "2026-12-07T21:09:56+00:00"
+    "scraped_at": "2026-12-15T04:14:32+00:00"
+  },
+  {
+    "company_name": "PwC UK",
+    "program_name": "Advancing Social Mobility Programme, Spring 2027 (Students from Lower Socio-Economic Backgrounds; First Year of Any Undergraduate Degree or Second Year of a Four-Year Degree; Legal Services Track Requires a Law Degree; Tracks incl. Deals, Legal Services, Management Consulting, Risk & Compliance, Tax, Technology Consulting; Three-Day In-Office Programme, Office Assigned by PwC)",
+    "target_audience": "Undergraduate",
+    "target_year": "All",
+    "field": "General Tech",
+    "application_link": "https://jobs.pwc.co.uk/earlycareers/uk/en/search-results?keywords=Advancing%20Social%20Mobility",
+    "status": "Open",
+    "description": "Insight Programme UK — Birmingham, Leeds, Manchester, London & other PwC offices by track (in-person) Deadline: No deadline published (live application).",
+    "term": "Spring 2027",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://jobs.pwc.co.uk/earlycareers/uk/en/search-results?keywords=Advancing%20Social%20Mobility",
+    "scraped_at": "2026-12-15T04:15:05+00:00"
+  },
+  {
+    "company_name": "PwC UK",
+    "program_name": "Black Talent in Business Programme, Spring 2027 (Black undergraduate students; First Year of Any Undergraduate Degree or Second Year of a Four-Year Degree; Any Subject Except Legal Services Track, Which Requires a Law Degree; Choose One of 10 Business-Area Tracks: Audit & Assurance, Tax, Deals, Actuarial, Economics/Management/Technology Consulting, Risk & Compliance, Legal Services, Engineering/Data Science & Analytics; Three-Day In-Office Programme, Office Assigned by PwC)",
+    "target_audience": "Undergraduate",
+    "target_year": "All",
+    "field": "Data Science/AI",
+    "application_link": "https://jobs.pwc.co.uk/earlycareers/uk/en/search-results?keywords=Black%20Talent%20in%20Business",
+    "status": "Open",
+    "description": "Insight Programme UK — Birmingham, London & other PwC offices by track (in-person) Deadline: No deadline published (live application).",
+    "term": "Spring 2027",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://jobs.pwc.co.uk/earlycareers/uk/en/search-results?keywords=Black%20Talent%20in%20Business",
+    "scraped_at": "2026-12-15T04:15:02+00:00"
   },
   {
     "company_name": "Rivian",
@@ -1122,7 +1182,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://rivian.com/stories/early-career-growth",
-    "scraped_at": "2026-12-07T21:13:22+00:00"
+    "scraped_at": "2026-12-15T04:18:30+00:00"
   },
   {
     "company_name": "Salesforce",
@@ -1137,7 +1197,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.salesforce.com/company/careers/university/internships/?bc=OTH",
-    "scraped_at": "2026-12-07T21:13:41+00:00"
+    "scraped_at": "2026-12-15T04:18:53+00:00"
   },
   {
     "company_name": "Salesforce",
@@ -1152,22 +1212,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.salesforce.com/company/careers/university/internships/?bc=OTH",
-    "scraped_at": "2026-12-07T21:13:41+00:00"
-  },
-  {
-    "company_name": "SAP",
-    "program_name": "STAR — Technical Focus, Spring/Summer 2027 (Newtown Square) (Paid multi-year rotations; first-/second-year focus at typical four-year institutions; current bachelor’s in CS or related; Philadelphia-area university; at least two full school years remaining; 3 on-site days/week; 10–20 hours/week in school, 40 in summer; work authorization)",
-    "target_audience": "Undergraduate",
-    "target_year": "Freshman/Sophomore",
-    "field": "General Tech",
-    "application_link": "https://careers.sap.com/job/Newtown-Square-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Technical-Focus-SpringSummer-2027Newtown-Square-PA-19073/1430469433/",
-    "status": "Open",
-    "description": "Newtown Square, PA (hybrid, three days/week in office) Deadline: No deadline published (live job-specific application).",
-    "term": "Summer 2027",
-    "location": "",
-    "source": "curated",
-    "source_url": "https://careers.sap.com/job/Newtown-Square-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Technical-Focus-SpringSummer-2027Newtown-Square-PA-19073/1430469433/",
-    "scraped_at": "2026-12-07T21:09:57+00:00"
+    "scraped_at": "2026-12-15T04:18:53+00:00"
   },
   {
     "company_name": "Simons Foundation",
@@ -1182,7 +1227,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.simonsfoundation.org/careers/internship-opportunities/",
-    "scraped_at": "2026-12-07T21:55:21+00:00"
+    "scraped_at": "2026-12-15T05:08:34+00:00"
   },
   {
     "company_name": "Stevens Institute of Technology",
@@ -1190,29 +1235,14 @@
     "target_audience": "Undergraduate",
     "target_year": "All",
     "field": "General Tech",
-    "application_link": "https://www.stevens.edu/career-center/for-students",
+    "application_link": "https://www.stevens.edu/student-life/career-center/for-students",
     "status": "Unknown",
     "description": "Students and employers are at the center of everything we do in the Stevens Career Center. Our dedicated team of professionals continuously strive to enhance your experience by delivering high-touch, personalized services and resources.",
     "term": "",
     "location": "",
     "source": "crawl",
     "source_url": "https://www.stevens.edu/student-life/career-center",
-    "scraped_at": "2026-12-07T21:57:38+00:00"
-  },
-  {
-    "company_name": "Stevens Institute of Technology",
-    "program_name": "Peer Leader Program",
-    "target_audience": "Undergraduate",
-    "target_year": "Freshman",
-    "field": "General Tech",
-    "application_link": "https://www.stevens.edu/apply",
-    "status": "Unknown",
-    "description": "The goal of the Peer Leader Program is to provide an opportunity for new first-year students to connect with mentors who are knowledgeable about Stevens in order to ease the transition into Stevens.",
-    "term": "",
-    "location": "",
-    "source": "crawl",
-    "source_url": "https://www.stevens.edu/student-life/student-support",
-    "scraped_at": "2026-12-07T21:57:45+00:00"
+    "scraped_at": "2026-12-15T05:11:11+00:00"
   },
   {
     "company_name": "Stevens Institute of Technology",
@@ -1226,23 +1256,53 @@
     "term": "",
     "location": "",
     "source": "crawl",
-    "source_url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
-    "scraped_at": "2026-12-07T21:57:39+00:00"
+    "source_url": "https://www.stevens.edu/admissions/undergraduate-admissions/special-programs",
+    "scraped_at": "2026-12-15T05:11:13+00:00"
   },
   {
     "company_name": "Susquehanna",
-    "program_name": "Discovery Event: High School + First Year College Students (Virtual)",
+    "program_name": "Discovery Programme: Equity Research, 2027 (Current First- or Second-Year Students in Finance/Commerce, Economics, Maths, Actuarial, CS, Statistics or Engineering; Invitation-Only Multi-Day On-Site Event; Online Assessment for Eligible Applicants; Fast-Track to Summer 2028 Internships in London/Dublin)",
     "target_audience": "Undergraduate",
     "target_year": "Freshman/Sophomore",
     "field": "Software Engineering",
-    "application_link": "https://careers-sig.icims.com/jobs/11571/login",
-    "status": "Unknown",
-    "description": "Toggle navigation What We Do Who We Are Careers Blog Discovery Event: High School + First Year College Students (Virtual) Bala Cynwyd (Greater Philadelphia) , United States Hidden (18045) December 2026 Start Back Discovery Event: High School + First Year College Students (Virtual)…",
-    "term": "Fall 2026",
+    "application_link": "https://careers.sig.com/jobs/11573?lang=en-us",
+    "status": "Open",
+    "description": "Discovery Programme Dublin, Ireland / London, UK (in-person) Deadline: No deadline published (live application).",
+    "term": "Summer 2028",
     "location": "",
-    "source": "crawl",
-    "source_url": "https://careers.sig.com/jobs/11571?lang=en-us",
-    "scraped_at": "2026-12-07T21:14:49+00:00"
+    "source": "curated",
+    "source_url": "https://careers.sig.com/jobs/11573?lang=en-us",
+    "scraped_at": "2026-12-15T04:14:57+00:00"
+  },
+  {
+    "company_name": "Susquehanna",
+    "program_name": "Discovery Programme: Macro Analyst, 2027 (Current First- or Second-Year Students in Finance/Commerce, Economics, Maths, Actuarial, CS, Statistics or Engineering; Invitation-Only Multi-Day On-Site Event; Next Steps in January; Fast-Track to Summer 2028 Internships in London/Dublin)",
+    "target_audience": "Undergraduate",
+    "target_year": "Freshman/Sophomore",
+    "field": "Software Engineering",
+    "application_link": "https://careers.sig.com/jobs/13862?lang=en-us",
+    "status": "Open",
+    "description": "Discovery Programme London, UK / Dublin, Ireland (in-person) Deadline: No deadline published (live application).",
+    "term": "Summer 2028",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://careers.sig.com/jobs/13862?lang=en-us",
+    "scraped_at": "2026-12-15T04:14:57+00:00"
+  },
+  {
+    "company_name": "Susquehanna",
+    "program_name": "Discovery Programme: Quantitative Trading & Quantitative Strategy Development, 2027 (Current Second-Year Students of a Three- or Four-Year Degree, or Third Year of a Five-Year Degree; Available for Summer 2028 Internships; Maths, CS, Engineering, Physics, Statistics, Finance or Economics; Online Maths Assessment; Direct Pathway to Summer 2028 Internships)",
+    "target_audience": "Undergraduate",
+    "target_year": "Sophomore",
+    "field": "Software Engineering",
+    "application_link": "https://careers.sig.com/jobs/11203?lang=en-us",
+    "status": "Open",
+    "description": "Discovery Programme Dublin, Ireland / London, UK (in-person) Deadline: No deadline published (live application).",
+    "term": "Summer 2028",
+    "location": "",
+    "source": "curated",
+    "source_url": "https://careers.sig.com/jobs/11203?lang=en-us",
+    "scraped_at": "2026-12-15T04:14:34+00:00"
   },
   {
     "company_name": "Susquehanna",
@@ -1257,7 +1317,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://careers.sig.com/jobs/11259?lang=en-us",
-    "scraped_at": "2026-12-07T21:10:14+00:00"
+    "scraped_at": "2026-12-15T04:14:49+00:00"
   },
   {
     "company_name": "Susquehanna",
@@ -1272,22 +1332,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://careers.sig.com/jobs/11264?lang=en-us",
-    "scraped_at": "2026-12-07T21:10:13+00:00"
-  },
-  {
-    "company_name": "Susquehanna",
-    "program_name": "Discovery — Trading System Engineer (2027)",
-    "target_audience": "Undergraduate",
-    "target_year": "Sophomore",
-    "field": "General Tech",
-    "application_link": "https://careers.sig.com/jobs/11491?lang=en-us",
-    "status": "Unknown",
-    "description": "Career discovery program (Sophomore cohort; graduation winter 2028 or spring 2029) Bala Cynwyd, PA (Philadelphia Area) Deadline: November 16, 2026.",
-    "term": "Winter 2028",
-    "location": "",
-    "source": "curated",
-    "source_url": "https://careers.sig.com/jobs/11491?lang=en-us",
-    "scraped_at": "2026-12-07T21:09:56+00:00"
+    "scraped_at": "2026-12-15T04:14:46+00:00"
   },
   {
     "company_name": "Tal",
@@ -1302,7 +1347,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/2067-Ignite-with-Tech/en-GB?fbclid=IwAR2lPQ8W7_graetvLg1dvaryK3wdtx3oYmGwvPMfwHPx3ORDAVuYShGuVfw",
-    "scraped_at": "2026-12-07T21:09:56+00:00"
+    "scraped_at": "2026-12-15T04:14:32+00:00"
   },
   {
     "company_name": "Two Sigma",
@@ -1317,7 +1362,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://careers.twosigma.com/",
-    "scraped_at": "2026-12-07T21:09:54+00:00"
+    "scraped_at": "2026-12-15T04:14:31+00:00"
   },
   {
     "company_name": "Uber",
@@ -1332,7 +1377,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://jobs.uber.com/en/teams/emerging-talent/",
-    "scraped_at": "2026-12-07T21:09:59+00:00"
+    "scraped_at": "2026-12-15T04:14:38+00:00"
   },
   {
     "company_name": "Visa",
@@ -1347,7 +1392,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://corporate.visa.com/en/careers.html",
-    "scraped_at": "2026-12-07T21:09:56+00:00"
+    "scraped_at": "2026-12-15T04:14:32+00:00"
   },
   {
     "company_name": "Wabtec",
@@ -1362,22 +1407,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://careers.wabtec.com/early-careers-internships",
-    "scraped_at": "2026-12-07T22:05:17+00:00"
-  },
-  {
-    "company_name": "Wabtec",
-    "program_name": "Pittsburgh Robotics & AI Discovery Day 2026",
-    "target_audience": "All",
-    "target_year": "All",
-    "field": "Data Science/AI",
-    "application_link": "https://us.smrtr.io/4dRKd",
-    "status": "Unknown",
-    "description": "Join us for this free event showcasing cutting-edge robotics, automation, and AI. Visit Wabtec's booth to meet our team, learn about our innovations, and explore career opportunities.",
-    "term": "",
-    "location": "",
-    "source": "crawl",
-    "source_url": "https://careers.wabtec.com/events",
-    "scraped_at": "2026-12-07T22:05:20+00:00"
+    "scraped_at": "2026-12-15T05:20:04+00:00"
   },
   {
     "company_name": "WallStreetQuants",
@@ -1392,7 +1422,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.thewallstreetquants.com/jobs/launchpad-quant-trading-program-at-imc-b6528059-3c04-4eb9-8d69-a4f36096549c",
-    "scraped_at": "2026-12-07T22:05:20+00:00"
+    "scraped_at": "2026-12-15T05:20:12+00:00"
   },
   {
     "company_name": "WallStreetQuants",
@@ -1407,7 +1437,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.thewallstreetquants.com/jobs/launchpad-software-engineer-program-at-imc-25fe0b83-8b5e-4716-8f6a-368bdbc50ba9",
-    "scraped_at": "2026-12-07T22:05:18+00:00"
+    "scraped_at": "2026-12-15T05:20:08+00:00"
   },
   {
     "company_name": "Wayne State College",
@@ -1422,7 +1452,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://wsc.academicworks.com/opportunities/7820",
-    "scraped_at": "2026-12-07T21:10:01+00:00"
+    "scraped_at": "2026-12-15T04:14:37+00:00"
   },
   {
     "company_name": "WEC Energy Group",
@@ -1437,22 +1467,7 @@
     "location": "",
     "source": "crawl",
     "source_url": "https://www.wecenergygroup.com/careers/engineering.htm",
-    "scraped_at": "2026-12-07T22:06:04+00:00"
-  },
-  {
-    "company_name": "Wellmark Blue Cross and Blue Shield",
-    "program_name": "Operations Business Support Internship — Insure Your Future, Summer 2027 — Operations / insurance / risk management / healthcare management / business analytics / engineering / finance: Support health insurance business processes with procedure documentation, data analysis and testing. Prior business experience and manual test-case experience are preferred. Summer 2027 internship; compensation and duration in weeks are not stated in the role. Eligibility: Current college sophomore studying Operations, Finance, Engineering, Business Insurance, Health Care Management, Risk Management & Insurance, Business Management, Business Analytics or a related programme. No immigration sponsorship now or in the future; the posting explicitly excludes F-1 CPT/OPT and other listed visa-related work authorization. Deadline: No employer closing date published (current application verified)",
-    "target_audience": "Undergraduate",
-    "target_year": "Sophomore",
-    "field": "Data Science/AI",
-    "application_link": "https://jobs.smartrecruiters.com/WellmarkInc/744000148917958-operations-business-support-internship-insure-your-future-",
-    "status": "Open",
-    "description": "Des Moines, Iowa, USA (hybrid headquarters schedule)",
-    "term": "Summer 2027",
-    "location": "",
-    "source": "curated",
-    "source_url": "https://jobs.smartrecruiters.com/WellmarkInc/744000148917958-operations-business-support-internship-insure-your-future-",
-    "scraped_at": "2026-12-07T21:09:56+00:00"
+    "scraped_at": "2026-12-15T05:20:56+00:00"
   },
   {
     "company_name": "Wellmark Blue Cross and Blue Shield",
@@ -1467,7 +1482,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://jobs.smartrecruiters.com/WellmarkInc/744000148918088-operations-internship-insure-your-future-",
-    "scraped_at": "2026-12-07T21:09:56+00:00"
+    "scraped_at": "2026-12-15T04:14:32+00:00"
   },
   {
     "company_name": "Wells Fargo",
@@ -1482,7 +1497,7 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.wellsfargojobs.com/job/-/-/1251/17281627?utm_source=Indeed&utm_medium=organic&utm_campaign=Indeed",
-    "scraped_at": "2026-12-07T21:09:55+00:00"
+    "scraped_at": "2026-12-15T04:14:31+00:00"
   },
   {
     "company_name": "Zillow",
@@ -1497,6 +1512,6 @@
     "location": "",
     "source": "curated",
     "source_url": "https://www.zillow.com/careers/internships/",
-    "scraped_at": "2026-12-07T21:09:58+00:00"
+    "scraped_at": "2026-12-15T04:14:33+00:00"
   }
 ]

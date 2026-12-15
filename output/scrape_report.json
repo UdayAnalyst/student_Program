@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-07T22:11:52+00:00",
-  "duration_min": 62.0,
-  "programs": 100,
-  "companies_with_programs": 68,
+  "generated_at": "2026-12-15T05:28:09+00:00",
+  "duration_min": 73.7,
+  "programs": 101,
+  "companies_with_programs": 73,
   "by_source": {
-    "crawl": 48,
-    "curated": 49,
+    "curated": 57,
+    "crawl": 41,
     "workday": 1,
     "manual": 2
   },
   "by_status": {
-    "Unknown": 72,
-    "Open": 23,
-    "Rolling": 1,
+    "Open": 35,
+    "Unknown": 60,
+    "Rolling": 2,
     "Closed": 4
   },
   "by_field": {
-    "Software Engineering": 54,
-    "General Tech": 33,
-    "IT/Infrastructure": 1,
     "Data Science/AI": 10,
-    "Product": 2
+    "Software Engineering": 55,
+    "General Tech": 31,
+    "IT/Infrastructure": 1,
+    "Product": 4
   },
-  "candidates_found": 280,
-  "dropped_non_tech": 177,
+  "candidates_found": 279,
+  "dropped_non_tech": 175,
   "dropped_non_tech_examples": [
-    "AIG: Shaping AIG’s Future Leaders [crawl]",
     "AIG: TIME Recognizes AIG Among the \"Best Companies for Future Leaders\" [crawl]",
+    "AQR Capital Management: AQR Discovery - Early Engagement Program [crawl]",
     "Accenture: Early Talent Programs [crawl]",
     "Accenture: Elevate to Innovate Externship [crawl]",
     "Accenture: Student Leadership Program [crawl]",
@@ -37,13 +37,14 @@
     "Advocate Health Care: Respiratory Therapy Externship [crawl]",
     "Advocate Health Care: Respiratory therapy student programs [crawl]",
     "Advocate Health Care: Summer Nurse Externship Program [crawl]",
+    "Aetna / CVS Health: Virtual Underwriting Externship — Intro to Insurance & Underwriting, Winter 2027 (Undergraduates with sophomore standing; December 2028–May 2029 graduation; unpaid; 3-week virtual program, Tue–Thu 3:00–4:30 PM ET, January 26–February 11, 2027; must attend all sessions; resume + on-demand video interview; completers get priority for the Summer 2028 Underwriting Internship) [curated]",
     "Airbnb: Legal Intern, Tax [crawl]",
     "Airbus: Explore internships opportunities in your country [crawl]",
     "Alcon: Innovate Boldly R&D Externship [crawl]",
+    "Amazon: Injah: Amazon Future Leaders Program [crawl]",
     "American Meteorological Society: AMS First-Year Undergraduate Scholarship (2027) [curated]",
     "Amwins: Internship Programme [crawl]",
     "Apex Fintech Solutions: Open Sophomore Opportunity Summit | January 13th & January 14th [crawl]",
-    "AstraZeneca: Summer Internship Program (US) [crawl]",
     "Atrium Health: Illinois & Wisconsin student respiratory therapy programs [crawl]",
     "Atrium Health: Imaging Externship [crawl]",
     "Atrium Health: Internships, externships and training programs for Allied Health students [crawl]",
@@ -51,24 +52,19 @@
     "Atrium Health: Respiratory Therapy Externship [crawl]",
     "Atrium Health: Respiratory therapy student programs [crawl]",
     "Atrium Health: Summer Nurse Externship Program [crawl]",
-    "BNY: PRE-INTERNSHIP APPLICATION PROCESS [crawl]",
-    "BNY: PRE-INTERNSHIP PROGRAM [crawl]",
-    "BNY: PRE-INTERNSHIP PROGRAMS [crawl]",
-    "BNY: PRE-INTERNSHIP PROGRAMS – FRESHMAN JUMPSTART [crawl]",
-    "BNY: THE FUTURE LEADERS AT BNY [crawl]",
     "BP: Early engagement programmes [crawl]",
-    "Bain Capital: Investors of Tomorrow — Boston (November 2026) [curated]",
     "Baird: Firmwide Intern Program [crawl]",
-    "Baird: Women in Equity Research Event (2026) [curated]",
+    "Baker Hughes: Emerging Leaders [crawl]",
     "Baker McKenzie: First Year Scheme 2027 [curated]",
-    "Bank of America: Spring Insight Program(me) [crawl]",
     "Barclays: Discovery Programme [crawl]",
+    "Barclays: Insight days [crawl]",
     "BlackRock: BlackRock’s Insight Experience [crawl]",
     "BlackRock: Hong Kong Insight Experience [crawl]",
     "BlackRock: Placement Programme [crawl]",
     "BlackRock: Singapore Insight Experience [crawl]",
     "BlackRock: Spring Insight Event [crawl]",
-    "Blackstone: EMEA Future Leaders Spring Insight Programme (2027) [curated]",
+    "Bristows: 1st Year IP Workshop (Online) — June 11, 2027 (First-year undergraduates; any degree discipline; one-day intellectual property law workshop; online application form + short video interview for selected applicants; create an account on the Bristows AllHires portal to apply) [curated]",
+    "Burger King Foundation / Scholarship America: BK℠ Scholars 2027–28 — General Track incl. James W. McLamore WHOPPER® Scholarship (Graduating 2027 High School Seniors) [curated]",
     "CHS: Intern spotlight: Allison Engelhart prepares for an ag career [crawl]",
     "Capital Group: Explore programs built around your potential [crawl]",
     "Capital One: EARLY INTERNSHIP PROGRAM ROLES [crawl]",
@@ -85,48 +81,45 @@
     "Citi: Pre-Internships [crawl]",
     "Citi: Program Applications and Event Registration [crawl]",
     "Cleveland Clinic: Nurse Associate Externship Gives Students Real-World Experience [crawl]",
+    "Covington & Burling: CovInsights 2027 — London (First-year law students and second-year non-law students not yet eligible for vacation schemes; two-day interactive programme, April 7–8, 2027: practice-area introductions, group exercise, application skills workshop, networking; pay not stated) [curated]",
     "CoxHealth: Nursing Externship [crawl]",
     "CoxHealth: Nursing Externships [crawl]",
-    "Delta Dental of Iowa: Data Analysis Intern — Insure Your Future, Summer 2027 — Insurance / risk management / data analytics / statistics / financial reporting: Underwriting and actuarial exposure through risk/pricing analysis, data queries, project assignments and presentations; includes Insure Your Future leadership and networking. Pay amount and internship end date are not published. Eligibility: Currently enrolled college freshman or sophomore pursuing a bachelor’s degree in Data Analytics, Risk Management, Financial Reporting, Statistics or a related field; GPA 3.0+ verified by transcript; intermediate Excel and Microsoft Office skills; available for programme leadership/networking events. Deadline: No employer closing date published (current application verified) [curated]",
+    "Dechert: First Year Insight Day — February 2027 (First Year of a Law Degree, or First or Second Year of a Non-Law Degree; Practice-Area Sessions, Networking with Trainees and Associates, Application Skills Workshop; Select 'First Year Insight Day - February 2027' on the Portal) [curated]",
     "Deutsche Bank: Insight Programmes & Events [crawl]",
     "Deutsche Bank: Insight Programmes [crawl]",
     "Disney: Explore Program Roles [crawl]",
     "Dominion Energy: Careers in Energy Student Conference [crawl]",
     "Dominion Energy: Intern - Associate Project Design (Northern Virginia - Multiple Locations) [crawl]",
+    "Dominion Energy: Intern - System Protection Technician (Herndon/Loudoun, VA) [crawl]",
+    "Eastern Illinois University — School of Business: Gene and Dee (Carpenter) McDivitt Accounting Scholarship — Incoming Fall 2027 Accounting Freshmen (amount varies; full-time; HS GPA 3.5+ and/or top 10% of class; preference to graduates of Coles or Shelby County, IL, high schools, then contiguous counties; essay and one teacher/counselor recommendation; EIU login required) [curated]",
     "Elanco: Emerging Leaders Program [crawl]",
     "Empower: Internship FAQs [crawl]",
     "Eversheds Sutherland: First-Year Law / Second-Year Non-Law Virtual Open Day (2027) [curated]",
     "Expedia Group: 2027 Career Discovery Program - North Seattle College [workday]",
     "Fairlife: RELEVANT EXPERIENCE\u0003 [crawl]",
+    "Fidelity International: 2027 Spring Insight Programme — London (First-year students on a 3-year degree or second-year students on a 4-year degree, graduating 2029; any degree subject; UK right to work not required to apply; three days, expected April 14–16, 2027 (TBC), hybrid with virtual and in-person London days; travel and accommodation support; form + CV + online tests + Zoom interview; one Fidelity early-careers application per cycle) [curated]",
     "Fortrea: Externship program [crawl]",
+    "Freshfields: UK First Years Insight Scheme 2027 (First-year undergraduates only, any degree discipline; second-years on four-year courses not eligible; unpaid; two days, April 7–8, 2027; possible fast-track in Summer Vacation Scheme recruitment; non-rolling review after close) [curated]",
     "Frontier Economics: A-Level Insight Day [crawl]",
-    "GCM Grosvenor: 2027 Sophomore Investments Insight Day – NYC [greenhouse]",
-    "Gannett Fleming: Emerging Leaders [crawl]",
+    "GCM Grosvenor: 2027 Sophomore PE Secondaries Insight Day – Chicago [greenhouse]",
     "Gibson Dunn: London First-Year Insight Days — In-Person / Virtual (2027) [curated]",
     "Gilead Sciences: Gain Real World Experience [crawl]",
     "Gilead Sciences: Gilead Internship Program [crawl]",
-    "Girls Who Invest: GWI Scholars Program (2027) [curated]",
     "Global Partners: Emerging Leaders [crawl]",
     "Golden Apple Foundation: Golden Apple Scholars — College Freshman/Sophomore Track, 2026–27 Application [curated]",
     "Goldman Sachs: Emerging Leaders Series [manual]",
-    "Hagan Scholarship Foundation: Hagan Scholarship — Incoming College Freshmen, 2027–2028 [curated]",
-    "Houlihan Lokey: Investment Banking Insight Day — Corporate Finance (2026) [curated]",
-    "Howard University: Explore Residence Halls [crawl]",
     "Howard University: Externship/Practicum [crawl]",
     "Howard University: Parent & Family Program [crawl]",
     "Howard University: Tuition Rebate Program [crawl]",
     "Howden: Insight programmes [crawl]",
     "Icahn School of Medicine at Mount Sinai: FlexMed Early Assurance Program — 2027 Application [curated]",
-    "Insight Partners: Inclusion by Insight Virtual Summit (2027) [curated]",
     "Intermountain Healthcare: Programs to further your career [crawl]",
     "JP Morgan Chase: Pre-internships [crawl]",
-    "JPMorganChase: Investment Banking & Markets Insights Program (December 2026) [curated]",
-    "Jack Kent Cooke Foundation: College Scholarship Program — Entering Fall 2027 [curated]",
+    "Jackie Robinson Foundation: JRF Scholarship — 2027 Incoming Scholars [curated]",
     "James Madison University: School of Media Arts and Design Incoming First-Year Journalism Scholarships (Fall 2027) [curated]",
     "Jane Street: Bridge [crawl]",
     "Jane Street: Bridge — London (2027) [curated]",
     "Kaiser Permanente: Northwest Fellowship Program: Calling All Future Leaders [crawl]",
-    "KeyBanc Capital Markets: Investment Banking Sophomore Series (2027) [curated]",
     "Kite Pharma: Gain Real World Experience [crawl]",
     "Kite Pharma: Gilead Internship Program [crawl]",
     "Lander University Foundation / College of Nursing: Nahn Joo Chang Scholarship — Incoming First-Year Pre-Nursing (2027–2028) [curated]",
@@ -137,33 +130,39 @@
     "Liberty Mutual: Internships, Apprenticeships and Discovery Programs [crawl]",
     "Liberty Mutual: Spark Summit [crawl]",
     "Liberty Mutual: Unite Summit [crawl]",
-    "Lincoln International: Sophomore Job Shadow Program (2026) [curated]",
-    "Lincoln International: Women in Finance Workshop (2026) [curated]",
+    "Linklaters: Pathfinder Programme 2027 (First-Year Undergraduates on a Three-Year Degree, or Second-Years on a Four-Year Degree; Any Degree; UK or Irish University) [curated]",
+    "Macfarlanes: First Year Insight Scheme 2027 (First-year students on a three-year degree or second-year students on a four-year degree; any discipline; UK right to work required — student-visa holders only if dates fall outside term time; paid, £525–£545 for the week (firm pages differ); five days, June 28–July 2, 2027; c.25 places; application form + online assessment + telephone interview; non-rolling review) [curated]",
     "MarketAxess: Future Women in Fintech Program: a reflection [crawl]",
-    "Mercer University: Political science majors selected for Georgia Legislative Internship Program [crawl]",
-    "Montana State University Honors College: Presidential Scholarship — Incoming First-Year Students, Fall 2027 [curated]",
-    "North Carolina A&T State University: Honors Distinguished Scholars Program (Incoming Fall 2027 Freshmen) — Cheatham-White, Dowdy & February One [curated]",
-    "North Carolina Central University: Cheatham-White Scholarship (Incoming Fall 2027 Freshmen) [curated]",
+    "Mayer Brown: London First Year Insight Event (Virtual) — April 21, 2027 (Exclusively first-year law students and penultimate-year non-law students — non-law students in their first year are not eligible; meet partners, associates, trainees and graduate recruitment; create an account on the Mayer Brown AllHires portal to apply) [curated]",
+    "Morgan Stanley: 2027 Spring Insight: Careers Across Finance, Risk & Business Services (Glasgow) (First- and Second-Year University Students; In-Person Event in the Finance, Risk & Business Services Divisions; April 7, 2027; Rolling Review; Introduction to 2028 Internship and Graduate Programmes) [curated]",
+    "Morgan Stanley: 2027 Spring Insight: Operations (Glasgow) (First- and Second-Year University Students; In-Person Event in the Operations Division; April 6, 2027, 15:00–17:00; Rolling Review; Introduction to 2028 Internship and Graduate Programmes) [curated]",
+    "North Carolina Central University: Incoming-Freshman & Sophomore Endowed Scholarships — 2027–2028 (Named NCCU awards for admitted incoming freshmen only: Class of 1965 and Class of 1968 Endowed, need-based and renewable with preference to prior recipients; W. W. and Hazel Walston for incoming liberal-arts freshmen, HS GPA 2.5+, need; Liggett Group for freshmen with SAT 850+ (400+ math), GPA 2.7+ and high class rank; Marion Thorpe for a deserving freshman; Delaware Chapter A/A for first-year students from the Delaware area; Carl T. Snipes for need-based freshman student-athletes majoring in Criminal Justice; amounts to be determined; automatic consideration through the NCCU General Application; NCCU login required. ALSO: Otis W. Thompson: sophomore Biology B.S. major with the highest GPA, at least 3.0, and 12+ hours of biology/chemistry, with juniors considered only if no sophomore qualifies; Samuel Harris: rising sophomore of high moral character with community involvement and GPA 2.5+, tuition and fees only; amounts to be determined; automatic consideration through the NCCU General Application; NCCU login required) [curated]",
     "Northeastern State University Foundation: Incoming Freshman Foundation Scholarships — 2027–2028 [curated]",
     "Northeastern University: Step 2. Explore Program Options [crawl]",
     "Novogradac & Company: 2027 Summer Leadership Program — Atlanta/Alpharetta [curated]",
     "Optiver: FutureFocus: Quants (2027) [curated]",
+    "Osborne Clarke: Insight Scheme — April 2027, Bristol, London or Reading (First-year law and second-year non-law students; two days over the Easter break, mix of virtual and in-person sessions; shared application form for Insight Scheme, Vacation Scheme and Training Contract — select Insight Scheme and one office; online verbal and deductive reasoning tests within 5 days of issue; assessment centres February–March 2027) [curated]",
     "PepsiCo: Future Leaders [crawl]",
     "Piper Sandler: Spring Week FAQ [crawl]",
     "Plante Moran: 2027 Expo — Summer Student Leadership Program [curated]",
     "PlayStation: Internship program [crawl]",
+    "Point72: Point72 Academy Coffee Chats — Class of 2029 (EMEA) [greenhouse]",
     "RMIT University / George Alexander Foundation: George Alexander Foundation Scholarship — First Year of Tertiary Study, 2027 [curated]",
+    "RPC (Reynolds Porter Chamberlain): Virtual First Year Workshop 2027 (First-Year Law Students, or Second Year of a Four-Year Law Degree; Non-Law Students Must Be in Their Penultimate Year) [curated]",
     "Rochester Regional Health: New Graduate Registered Nurse Perioperative Explore Program [crawl]",
     "Rochester Regional Health: New Graduate Registered Nurse: Perioperative Explore Program - Unity Hospital [crawl]",
     "Rochester Regional Health: Perioperative EXPLORE Program [crawl]",
-    "SAP: STAR — Business Focus, Spring/Summer 2027 (Newtown Square) (Paid multi-year rotations; first-/second-year focus at typical four-year institutions; current bachelor’s in MIS/Business or related; Philadelphia-area university; at least two full school years remaining; 3 on-site days/week; 10–20 hours/week in school, 40 in summer; work authorization) [curated]",
+    "Ronald Reagan Presidential Foundation & Institute: GE-Reagan Foundation Scholarship Program 2027 [curated]",
     "Saab: Program Management Co-Op (Summer 2027) [crawl]",
     "Saint Leo University: First Year Experience [crawl]",
+    "Salisbury University Foundation: Brunkhorst Nursing ($800, renewable up to 8 semesters with GPA 2.5) & Cooper Honors Nursing ($1,600, Clarke Honors College admits only, GPA 3.0 to renew) — Incoming Fall 2027 Pre-Nursing/Nursing Freshmen (full-time; Brunkhorst needs a 3.0 high-school GPA and competitive SAT; Cooper recipients must enter the nursing program by junior year; SU login required) [curated]",
+    "Sam Houston State University — College of Criminal Justice: 50th Anniversary Freshman Academic Endowed Scholarship — Incoming Fall 2027 Criminal Justice / Victim Studies Freshmen ($1,000; academically outstanding incoming freshmen; automatic consideration through the Scholarships4Kats General Application after SHSU admission) [curated]",
     "San Francisco State University / Genentech Foundation: Genentech Foundation Freshman Scholarship — Incoming Fall 2027 Biology / Chemistry / Biochemistry [curated]",
     "Sandhills Global: Career & Internships - Sales & Marketing [crawl]",
     "Schroders: Spring insight programme [crawl]",
     "Sherwin-Williams: Internships, Co-Ops and Development Programs [crawl]",
     "Sherwin-Williams: Research & Development Internships [crawl]",
+    "Simmons & Simmons: Spring Insight Scheme 2027 — London (First-year law and non-law students, or penultimate-year non-law students; paid £150 for the two days; April 20–21, 2027; trainee shadowing, workshops and socials; one application per recruitment year) [curated]",
     "Simons Foundation: Research Internships [crawl]",
     "Sisterson & Co. LLP: FORGE Career Exploration Program — First-Year Accounting, 2027 [curated]",
     "Sisterson & Co. LLP: STEEL Summer Leadership Program — Sophomore Accounting, 2027 [curated]",
@@ -173,11 +172,9 @@
     "Sonoco: Emerging Leaders [crawl]",
     "Sonoco: Externship Program (New in 2026) [crawl]",
     "Sony Interactive Entertainment: Internship program [crawl]",
-    "Stand Together: The Other Side Academy (TOSA) Helps Students Transform [crawl]",
-    "Stifel: Emerging Leaders Webinar (October 2026) [curated]",
-    "Susquehanna: Discovery — Equity + Macro Research (2027) [curated]",
-    "Susquehanna: Discovery — Growth Equity (2027) [curated]",
-    "Susquehanna: Discovery — Quantitative Trading & Strategy Development (2027) [curated]",
+    "South Carolina State University — Clyburn Honors College: Clyburn Honors College Achiever Scholarship — 2027–2028 Entry (Current SC State students only, accepted only through the last semester of the sophomore year; cumulative GPA 3.4+ with 15+ SC State credit hours; SAT 1100+/ACT 24+; three letters, essays, autobiography, résumé and headshot; $5,000 per year; interview required; $300 non-refundable Honors College fee due on acceptance) [curated]",
+    "South Carolina State University — Clyburn Honors College: Clyburn Honors College Incoming-Freshman Scholarships — Fall 2027 (Separate honors application for admitted incoming SC State freshmen: Presidential, Valedictorian and Salutatorian awards cover tuition, room and board, books and fees for 4 years, and the General award covers tuition only; the form asks for SAT 1200+/ACT 27+, unweighted GPA 3.5+, rank letter or top-10% status, two letters, essays, autobiography, résumé and headshot; SC residents may also seek the need-based Clyburn Scholar designation of up to $10,000/year plus an internship; interview required; $300 non-refundable Honors College fee due on acceptance; 3.4–3.5 GPA to keep the award) [curated]",
+    "TIAA: 2027 Early Talent Internship: Actuarial Services [crawl]",
     "Tandem Diabetes Care: Emerging Leaders [crawl]",
     "Texas Capital Bank: 2028 IB Summer Analyst (for class of 2029) [workday]",
     "The Coca-Cola Company: HBCU Externship [crawl]",
@@ -191,22 +188,23 @@
     "The Hartford: Internships and Early Career Programs – Sophomore Year [crawl]",
     "Thoughtworks: Thoughtworks University: Preparing future leaders [crawl]",
     "Touro College of Pharmacy / Touro University: RxPLORE Summer Academy — First- and Second-Year College Students, 2027 [curated]",
+    "Tulane University School of Medicine — Department of Surgery: IMPRESS (Introduction to the Medical Profession: a Rotation to Empower Students), Summer 2027 (Students Who Have Completed Their Freshman or Sophomore Year of College; Interest in a Medical Career; 6 Weeks, June 7–July 16, 2027; Clinical Rotations, Simulation, Didactics and Physician Mentorship; Housing Provided + Food/Transportation Stipend on Completion; 250-Word Statement, Transcript and Two Recommendation Letters; Virtual Interviews March 5–6, 2027) [curated]",
     "UNCF / Fidelity Investments: Fidelity Scholars Bachelor’s Degree Program (Incoming 2027–2028 Freshmen) [curated]",
-    "University of Minnesota Twin Cities — Pre-Health Student Resource Center: Health Profession Pathways — Spring 2027 First-Year Cohort [curated]",
+    "University at Buffalo — Startup and Innovation Collaboratory: WNY Sophomore Externship Experience (SEE) — Summer 2027 (College sophomores; apply via UB Scholarship Portal with UBIT login; U.S. citizens or permanent residents only; all majors; $4,000 minus the cost of one credit of tuition and fees; ~25 hrs/week Mon–Thu at a WNY host employer plus Friday professional development, June 1–July 30/31, 2027; course credit + micro-credential; own housing and transportation) [curated]",
+    "University of Memphis — College of Education: Drs. Sunita & Manoj Jain Education Scholarship — Incoming Fall 2027 Teacher-Education Freshmen ($10,000/year, renewable up to 3 more years with a 3.0 GPA; one recipient; first-generation and/or Pell-eligible; first-time full-time freshmen from Shelby, Tipton, Fayette or Jackson-Madison County, TN high schools; GPA 3.0+ and ACT 18+; personal statement on why you want to teach; UofM login required) [curated]",
+    "University of Nebraska at Omaha — Journalism: Hartman Memorial & Gunnar Horn Journalism Talent Scholarships — Incoming Fall 2027 Journalism Freshmen (amounts vary; Gunnar Horn renews for up to four years with GPA 2.25+, Hartman renews for a second year; high-school publications experience expected; the Hartman supplement asks for two journalism samples and two references; UNO login required) [curated]",
     "University of North Texas / Terry Foundation: Terry Freshman Scholarship — Fall 2027 [curated]",
     "Vanguard: College to Corporate (C2C) Internship Program [crawl]",
     "Vanguard: North Star Sophomore Experiential Learning Program [crawl]",
-    "Weiss Asset Management: Underclassmen Fellowship — January 2027 [curated]",
-    "Wellmark Blue Cross and Blue Shield: Health Services Operations & Systems Internship — Insure Your Future, Summer 2027 — Business administration / business process management / health insurance / management information systems: Support population-health systems and business operations, including process documentation, configuration/data tasks, error reporting and regulatory/accreditation tracking. Summer 2027 internship; compensation and duration in weeks are not stated in the role. Eligibility: Current college sophomore studying MIS/CIS, Business Process Management, Business Administration or a related programme. No immigration sponsorship now or in the future; the posting explicitly excludes F-1 CPT/OPT and other listed visa-related work authorization. Deadline: No employer closing date published (current application verified) [curated]",
-    "Wellmark Blue Cross and Blue Shield: Human Resources Internship — Insure Your Future, Summer 2027 — Human resources / business administration / communications / journalism / marketing: Work on recruitment, onboarding, professional development and benefits projects, plus research, communications and internship programme coordination. Summer 2027 internship; compensation and duration in weeks are not stated in the role. Eligibility: Current college sophomore pursuing a bachelor’s degree in Human Resources, Business Administration, Communications, Journalism, Marketing or a related programme. No immigration sponsorship now or in the future; the posting explicitly excludes F-1 CPT/OPT and other listed visa-related work authorization. Deadline: No employer closing date published (current application verified) [curated]",
-    "Western Kentucky University: Potter College Creative Arts Scholarship — Incoming Freshman Creative Writing Track (2027–28) [curated]",
-    "William Blair: Private Wealth Intern Program [crawl]"
+    "West Virginia University — Health Careers Opportunity Program (HCOP): Happen Program — Summer 2027 (Incoming College Freshmen / Recent High School Graduates Entering WVU in Fall 2027; West Virginia Residents; U.S. Citizens; Must Meet at Least One of Low-Income, Rural, First-Generation or Former HSTA Student; Interest in Medicine, Dentistry, Pharmacy or Allied Health; Must Be Admitted to WVU by April 15; Free College Math, Chemistry or Statistics Course + Tutoring + Room and Board + $62 Stipend per Instructional Day; July 11–29, 2027; 25 Spots Reviewed First-Come, First-Served) [curated]",
+    "William Blair: Private Wealth Intern Program [crawl]",
+    "Willkie Farr & Gallagher: London First-Year Open Day, Spring 2027 (First-year law students or second-year non-law students; in-person day at London office, April 14, 2027: firm overview, trainee life, main practice areas, meet lawyers; predicted grades accepted for first-year law) [curated]"
   ],
   "companies_in_universe": 3204,
-  "pages_crawled": 12461,
-  "tasks": 4463,
+  "pages_crawled": 11995,
+  "tasks": 4474,
   "tasks_skipped_time_budget": 0,
-  "tasks_failed": 1071,
+  "tasks_failed": 1075,
   "failures": [
     {
       "target": "board: 3M",
@@ -252,6 +250,11 @@
       "target": "board: Ace Hardware",
       "url": "https://acehardware.wd1.myworkdayjobs.com/External",
       "error": "HTTP 429 from https://acehardware.wd1.myworkdayjobs.com/wday/cxs/acehardware/External/jobs"
+    },
+    {
+      "target": "board: Acima",
+      "url": "https://upbound.wd501.myworkdayjobs.com/Acima",
+      "error": "HTTP 429 from https://upbound.wd501.myworkdayjobs.com/wday/cxs/upbound/Acima/jobs"
     },
     {
       "target": "board: Activision-Blizzard",
@@ -344,6 +347,11 @@
       "error": "HTTP 429 from https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/alexion/jobs"
     },
     {
+      "target": "board: ALFA LAVAL",
+      "url": "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs",
+      "error": "HTTP 429 from https://alfalaval.wd3.myworkdayjobs.com/wday/cxs/alfalaval/Alfa_Laval_jobs/jobs"
+    },
+    {
       "target": "board: Allegion",
       "url": "https://allegion.wd5.myworkdayjobs.com/careers",
       "error": "HTTP 429 from https://allegion.wd5.myworkdayjobs.com/wday/cxs/allegion/careers/jobs"
@@ -384,6 +392,16 @@
       "error": "HTTP 429 from https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/altera/jobs"
     },
     {
+      "target": "board: Altera Corporation",
+      "url": "https://altera.wd1.myworkdayjobs.com/altera",
+      "error": "HTTP 429 from https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/altera/jobs"
+    },
+    {
+      "target": "board: AMCA",
+      "url": "https://boards.greenhouse.io/amca",
+      "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/amca/jobs"
+    },
+    {
       "target": "board: Amcor",
       "url": "https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site",
       "error": "HTTP 429 from https://amcor.wd5.myworkdayjobs.com/wday/cxs/amcor/amcor_external_career_site/jobs"
@@ -407,11 +425,6 @@
       "target": "board: American Cancer Society",
       "url": "https://acs.wd5.myworkdayjobs.com/acscareers",
       "error": "HTTP 429 from https://acs.wd5.myworkdayjobs.com/wday/cxs/acs/acscareers/jobs"
-    },
-    {
-      "target": "board: American Cancer Society Cancer Action Network",
-      "url": "https://acs.wd5.myworkdayjobs.com/acscan",
-      "error": "HTTP 429 from https://acs.wd5.myworkdayjobs.com/wday/cxs/acs/acscan/jobs"
     },
     {
       "target": "board: American Century Investments",
@@ -869,11 +882,6 @@
       "error": "HTTP 404 from https://api.lever.co/v0/postings/beta?mode=json"
     },
     {
-      "target": "board: BiblioCommons",
-      "url": "https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons",
-      "error": "HTTP 429 from https://volarisgroup.wd3.myworkdayjobs.com/wday/cxs/volarisgroup/BiblioCommons/jobs"
-    },
-    {
       "target": "board: Bio-Techne",
       "url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne",
       "error": "HTTP 429 from https://biotechne.wd5.myworkdayjobs.com/wday/cxs/biotechne/Biotechne/jobs"
@@ -982,6 +990,11 @@
       "target": "board: BorgWarner",
       "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers",
       "error": "HTTP 429 from https://borgwarner.wd5.myworkdayjobs.com/wday/cxs/borgwarner/BorgWarner_Careers/jobs"
+    },
+    {
+      "target": "board: Bose",
+      "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers",
+      "error": "HTTP 429 from https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
     },
     {
       "target": "board: Boston Dynamics",
@@ -1181,7 +1194,7 @@
     {
       "target": "board: Carnegie Mellon University",
       "url": "https://cmu.wd5.myworkdayjobs.com/cmu",
-      "error": "HTTP 422 from https://cmu.wd5.myworkdayjobs.com/wday/cxs/cmu/cmu/jobs"
+      "error": "HTTP 429 from https://cmu.wd5.myworkdayjobs.com/wday/cxs/cmu/cmu/jobs"
     },
     {
       "target": "board: Carrier Global",
@@ -1364,6 +1377,11 @@
       "error": "HTTP 429 from https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs"
     },
     {
+      "target": "board: Citi",
+      "url": "https://citi.wd5.myworkdayjobs.com/Citi_Early_Careers_Events_Site",
+      "error": "HTTP 429 from https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/Citi_Early_Careers_Events_Site/jobs"
+    },
+    {
       "target": "board: City of Aurora",
       "url": "https://auroragov.wd1.myworkdayjobs.com/careers",
       "error": "HTTP 429 from https://auroragov.wd1.myworkdayjobs.com/wday/cxs/auroragov/careers/jobs"
@@ -1426,7 +1444,7 @@
     {
       "target": "board: CliftonLarsonAllen",
       "url": "https://cliftonlarsonallen.wd1.myworkdayjobs.com/CLA",
-      "error": "HTTP 429 from https://cliftonlarsonallen.wd1.myworkdayjobs.com/wday/cxs/cliftonlarsonallen/CLA/jobs"
+      "error": "HTTP 422 from https://cliftonlarsonallen.wd1.myworkdayjobs.com/wday/cxs/cliftonlarsonallen/CLA/jobs"
     },
     {
       "target": "board: Clio",
@@ -1517,6 +1535,11 @@
       "target": "board: ConocoPhillips",
       "url": "https://conocophillips.wd1.myworkdayjobs.com/External",
       "error": "HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs"
+    },
+    {
+      "target": "board: Context",
+      "url": "https://jobs.ashbyhq.com/context",
+      "error": "HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/context"
     },
     {
       "target": "board: Continental Resources",
@@ -1640,11 +1663,6 @@
     },
     {
       "target": "board: Curtiss-Wright",
-      "url": "https://curtisswright.wd1.myworkdayjobs.com/cw_external_career_site",
-      "error": "HTTP 429 from https://curtisswright.wd1.myworkdayjobs.com/wday/cxs/curtisswright/cw_external_career_site/jobs"
-    },
-    {
-      "target": "board: Curtiss-Wright Corporation",
       "url": "https://curtisswright.wd1.myworkdayjobs.com/cw_external_career_site",
       "error": "HTTP 429 from https://curtisswright.wd1.myworkdayjobs.com/wday/cxs/curtisswright/cw_external_career_site/jobs"
     },
@@ -1839,6 +1857,11 @@
       "error": "HTTP 429 from https://drivetime.wd1.myworkdayjobs.com/wday/cxs/drivetime/DriveTime/jobs"
     },
     {
+      "target": "board: DriveWealth",
+      "url": "https://boards.greenhouse.io/drivewealth",
+      "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/drivewealth/jobs"
+    },
+    {
       "target": "board: Dropbox",
       "url": "https://boards.greenhouse.io/embed",
       "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/embed/jobs"
@@ -1971,7 +1994,7 @@
     {
       "target": "board: Environmental Defense Fund",
       "url": "https://osv-edf.wd5.myworkdayjobs.com/Confidential",
-      "error": "HTTP 429 from https://osv-edf.wd5.myworkdayjobs.com/wday/cxs/osv-edf/Confidential/jobs"
+      "error": "HTTP 422 from https://osv-edf.wd5.myworkdayjobs.com/wday/cxs/osv-edf/Confidential/jobs"
     },
     {
       "target": "board: Envista",
@@ -2207,11 +2230,6 @@
       "target": "board: FirstDay Foundation",
       "url": "https://nphosting.wd5.myworkdayjobs.com/FDFCareers",
       "error": "HTTP 429 from https://nphosting.wd5.myworkdayjobs.com/wday/cxs/nphosting/FDFCareers/jobs"
-    },
-    {
-      "target": "board: Fiserv",
-      "url": "https://fiserv.wd5.myworkdayjobs.com/ext",
-      "error": "HTTP 429 from https://fiserv.wd5.myworkdayjobs.com/wday/cxs/fiserv/ext/jobs"
     },
     {
       "target": "board: Five Below",
@@ -2499,6 +2517,16 @@
       "error": "HTTP 429 from https://goto.wd5.myworkdayjobs.com/wday/cxs/goto/GoToCareers/jobs"
     },
     {
+      "target": "board: Graco",
+      "url": "https://graco.wd501.myworkdayjobs.com/Graco_Careers",
+      "error": "HTTP 429 from https://graco.wd501.myworkdayjobs.com/wday/cxs/graco/Graco_Careers/jobs"
+    },
+    {
+      "target": "board: Grand Canyon University",
+      "url": "https://gcu.wd1.myworkdayjobs.com/GCU",
+      "error": "HTTP 429 from https://gcu.wd1.myworkdayjobs.com/wday/cxs/gcu/GCU/jobs"
+    },
+    {
       "target": "board: Granite Construction",
       "url": "https://granite.wd1.myworkdayjobs.com/careers",
       "error": "HTTP 429 from https://granite.wd1.myworkdayjobs.com/wday/cxs/granite/careers/jobs"
@@ -2689,11 +2717,6 @@
       "error": "HTTP 429 from https://hubinternational.wd1.myworkdayjobs.com/wday/cxs/hubinternational/HUBInternational/jobs"
     },
     {
-      "target": "board: HUB International",
-      "url": "https://hubinternational.wd1.myworkdayjobs.com/HUBInternational",
-      "error": "HTTP 429 from https://hubinternational.wd1.myworkdayjobs.com/wday/cxs/hubinternational/HUBInternational/jobs"
-    },
-    {
       "target": "board: Humana",
       "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site",
       "error": "HTTP 429 from https://humana.wd5.myworkdayjobs.com/wday/cxs/humana/humana_external_career_site/jobs"
@@ -2741,7 +2764,7 @@
     {
       "target": "board: IDEXX",
       "url": "https://idexx.wd1.myworkdayjobs.com/IDEXX",
-      "error": "HTTP 422 from https://idexx.wd1.myworkdayjobs.com/wday/cxs/idexx/IDEXX/jobs"
+      "error": "HTTP 429 from https://idexx.wd1.myworkdayjobs.com/wday/cxs/idexx/IDEXX/jobs"
     },
     {
       "target": "board: IGS Energy",
@@ -2796,7 +2819,7 @@
     {
       "target": "board: Insmed",
       "url": "https://insmed.wd5.myworkdayjobs.com/EXTERNAL",
-      "error": "HTTP 422 from https://insmed.wd5.myworkdayjobs.com/wday/cxs/insmed/EXTERNAL/jobs"
+      "error": "HTTP 429 from https://insmed.wd5.myworkdayjobs.com/wday/cxs/insmed/EXTERNAL/jobs"
     },
     {
       "target": "board: Insomniac",
@@ -2810,11 +2833,6 @@
     },
     {
       "target": "board: Insulet",
-      "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers",
-      "error": "HTTP 429 from https://insulet.wd5.myworkdayjobs.com/wday/cxs/insulet/insuletcareers/jobs"
-    },
-    {
-      "target": "board: Insulet Corporation",
       "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers",
       "error": "HTTP 429 from https://insulet.wd5.myworkdayjobs.com/wday/cxs/insulet/insuletcareers/jobs"
     },
@@ -2962,6 +2980,11 @@
       "target": "board: Jefferson Health",
       "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal",
       "error": "HTTP 429 from https://jeffersonhealth.wd5.myworkdayjobs.com/wday/cxs/jeffersonhealth/ThomasJeffersonExternal/jobs"
+    },
+    {
+      "target": "board: JINGDONG",
+      "url": "https://jd.wd103.myworkdayjobs.com/Campus_Career_Site",
+      "error": "HTTP 429 from https://jd.wd103.myworkdayjobs.com/wday/cxs/jd/Campus_Career_Site/jobs"
     },
     {
       "target": "board: JM Family",
@@ -3181,7 +3204,7 @@
     {
       "target": "board: Lilly USA",
       "url": "https://lilly.wd5.myworkdayjobs.com/CMP",
-      "error": "HTTP 429 from https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/CMP/jobs"
+      "error": "HTTP 422 from https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/CMP/jobs"
     },
     {
       "target": "board: Lindy",
@@ -3206,7 +3229,7 @@
     {
       "target": "board: LiveRamp",
       "url": "https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers",
-      "error": "HTTP 429 from https://liveramp.wd5.myworkdayjobs.com/wday/cxs/liveramp/LiveRampCareers/jobs"
+      "error": "HTTP 403 from https://liveramp.wd5.myworkdayjobs.com/wday/cxs/liveramp/LiveRampCareers/jobs"
     },
     {
       "target": "board: Lloyds Bank",
@@ -3306,7 +3329,7 @@
     {
       "target": "board: Magnite",
       "url": "https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers",
-      "error": "HTTP 429 from https://osv-rubicon.wd5.myworkdayjobs.com/wday/cxs/osv-rubicon/MagniteCareers/jobs"
+      "error": "HTTP 422 from https://osv-rubicon.wd5.myworkdayjobs.com/wday/cxs/osv-rubicon/MagniteCareers/jobs"
     },
     {
       "target": "board: MaintainX",
@@ -3360,11 +3383,6 @@
     },
     {
       "target": "board: Marsh",
-      "url": "https://mmc.wd1.myworkdayjobs.com/mmc",
-      "error": "HTTP 429 from https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/mmc/jobs"
-    },
-    {
-      "target": "board: Marsh & McLennan",
       "url": "https://mmc.wd1.myworkdayjobs.com/mmc",
       "error": "HTTP 429 from https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/mmc/jobs"
     },
@@ -3606,7 +3624,7 @@
     {
       "target": "board: National Renewable Energy Laboratory",
       "url": "https://nrel.wd5.myworkdayjobs.com/nrel",
-      "error": "HTTP 429 from https://nrel.wd5.myworkdayjobs.com/wday/cxs/nrel/nrel/jobs"
+      "error": "HTTP 404 from https://nrel.wd5.myworkdayjobs.com/wday/cxs/nrel/nrel/jobs"
     },
     {
       "target": "board: Nationwide",
@@ -3966,7 +3984,7 @@
     {
       "target": "board: PBS",
       "url": "https://vhr-pbs.wd5.myworkdayjobs.com/PBSCareers",
-      "error": "HTTP 429 from https://vhr-pbs.wd5.myworkdayjobs.com/wday/cxs/vhr-pbs/PBSCareers/jobs"
+      "error": "HTTP 422 from https://vhr-pbs.wd5.myworkdayjobs.com/wday/cxs/vhr-pbs/PBSCareers/jobs"
     },
     {
       "target": "board: PEAK6",
@@ -4386,7 +4404,7 @@
     {
       "target": "board: Sallie Mae",
       "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers",
-      "error": "HTTP 429 from https://sallie-mae.wd5.myworkdayjobs.com/wday/cxs/sallie-mae/Careers/jobs"
+      "error": "HTTP 422 from https://sallie-mae.wd5.myworkdayjobs.com/wday/cxs/sallie-mae/Careers/jobs"
     },
     {
       "target": "board: Samsung",
@@ -4991,7 +5009,7 @@
     {
       "target": "board: Ticketmaster",
       "url": "https://livenation.wd503.myworkdayjobs.com/en",
-      "error": "HTTP 404 from https://livenation.wd503.myworkdayjobs.com/wday/cxs/livenation/en/jobs"
+      "error": "HTTP 429 from https://livenation.wd503.myworkdayjobs.com/wday/cxs/livenation/en/jobs"
     },
     {
       "target": "board: Tilde Research",
@@ -5227,11 +5245,6 @@
       "target": "board: University of Texas - Austin",
       "url": "https://utaustin.wd1.myworkdayjobs.com/UTstaff",
       "error": "HTTP 429 from https://utaustin.wd1.myworkdayjobs.com/wday/cxs/utaustin/UTstaff/jobs"
-    },
-    {
-      "target": "board: University of Texas at Austin",
-      "url": "https://utaustin.wd1.myworkdayjobs.com/utstudent",
-      "error": "HTTP 429 from https://utaustin.wd1.myworkdayjobs.com/wday/cxs/utaustin/utstudent/jobs"
     },
     {
       "target": "board: University of Virginia",
@@ -5489,6 +5502,11 @@
       "error": "HTTP 429 from https://wpi.wd5.myworkdayjobs.com/wday/cxs/wpi/WPI_External_Career_Site/jobs"
     },
     {
+      "target": "board: Workstream",
+      "url": "https://boards.greenhouse.io/workstream",
+      "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/workstream/jobs"
+    },
+    {
       "target": "board: World Kinect",
       "url": "https://wfscorp.wd5.myworkdayjobs.com/wfscareers",
       "error": "HTTP 429 from https://wfscorp.wd5.myworkdayjobs.com/wday/cxs/wfscorp/wfscareers/jobs"
@@ -5554,14 +5572,14 @@
       "error": "HTTP 429 from https://zoll.wd5.myworkdayjobs.com/wday/cxs/zoll/ZOLLMedicalCorp/jobs"
     },
     {
-      "target": "board: Zoom",
-      "url": "https://zoom.wd5.myworkdayjobs.com/zoom",
-      "error": "HTTP 429 from https://zoom.wd5.myworkdayjobs.com/wday/cxs/zoom/zoom/jobs"
-    },
-    {
       "target": "board: Zurn Elkay Water Solutions",
       "url": "https://elkay.wd1.myworkdayjobs.com/Elkay_External",
       "error": "HTTP 429 from https://elkay.wd1.myworkdayjobs.com/wday/cxs/elkay/Elkay_External/jobs"
+    },
+    {
+      "target": "board: Zus Health",
+      "url": "https://jobs.lever.co/zushealth",
+      "error": "HTTP 404 from https://api.lever.co/v0/postings/zushealth?mode=json"
     }
   ]
 }
